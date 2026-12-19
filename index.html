@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Finding Paradise. Leopards, moonlight, and oil paintings by artist Aira Choi." />
+<link rel="icon" type="image/png" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/favicon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AIRA CHOI" />
+<meta property="og:title" content="AIRA CHOI — 아이라최" />
+<meta property="og:description" content="Finding Paradise. Leopards, moonlight, and oil paintings by artist Aira Choi." />
+<meta property="og:url" content="https://airachoi.com/" />
+<meta property="og:image" content="https://airachoi.com/assets/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AIRA CHOI — 아이라최" />
+<meta name="twitter:description" content="Finding Paradise. Leopards, moonlight, and oil paintings by artist Aira Choi." />
+<meta name="twitter:image" content="https://airachoi.com/assets/og-image.jpg" />
+<title>AIRA CHOI — 아이라최</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#fbfbfa; --ink:#101112; --muted:#717478; --line:#e2e2de;
+    --accent:#0d5c4a; --gold:#a97c1f; --bar:rgba(251,251,250,.92);
+    --dark:#0b100e; --dark-ink:#f2f2ef; --dark-muted:#9aa39d; --dark-line:#26302a;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0c0d0e; --ink:#f2f2ef; --muted:#989b9f; --line:#242628;
+      --accent:#5fc7a8; --gold:#d3a94e; --bar:rgba(12,13,14,.92);
+      --dark:#060807; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.6;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:2.25rem}
+  .en{font-family:"Archivo","Pretendard Variable",sans-serif}
+  .it{font-family:"Cormorant Garamond","Noto Serif KR",serif;font-style:italic;font-weight:500}
+  .wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+  @media(min-width:900px){.wrap{padding:0 44px}}
+  header{position:sticky;top:0;z-index:40;background:var(--bar);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+  .brand{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.06em;font-size:15px;white-space:nowrap}
+  .brand span{font-family:"Pretendard Variable",sans-serif;font-weight:500;letter-spacing:.02em;color:var(--muted);margin-left:10px;font-size:13px}
+  nav{display:flex;gap:2px}
+  nav a{padding:8px 10px;font-family:"Archivo",sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  nav a i{font-style:normal;font-family:"Pretendard Variable",sans-serif;font-size:11px;letter-spacing:0;margin-left:5px;opacity:.75}
+  nav a:hover{color:var(--ink)}
+  @media(max-width:680px){ .brand span{display:none} .brand{font-size:12.5px} .bar{gap:10px} nav a{padding:8px 3px;font-size:10px;letter-spacing:.02em} nav a i{display:none} }
+  section,footer.site{scroll-margin-top:56px}
+  .sec-jump{font-family:"Archivo",sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--gold);padding-bottom:3px;white-space:nowrap}
+  .sec-jump:hover{color:var(--ink)}
+  .hero{padding-top:56px}
+  @media(min-width:900px){.hero{padding-top:84px}}
+  .hero-meta{display:flex;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;
+    font-family:"Archivo",sans-serif;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    border-bottom:1px solid var(--ink);padding-bottom:14px}
+  .hero-meta b{color:var(--ink)}
+  h1{margin:0;font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;
+     font-size:clamp(52px,11.2vw,156px);line-height:.92;letter-spacing:-.02em;padding:30px 0 6px}
+  h1 .row{display:flex;align-items:baseline;gap:.16em;flex-wrap:wrap}
+  h1 .kr{font-family:"Pretendard Variable",sans-serif;font-weight:700;font-size:.22em;letter-spacing:.04em;color:var(--accent)}
+  .hero-sub{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap;padding:20px 0 40px}
+  .hero-sub .line{font-size:clamp(19px,2.6vw,27px);line-height:1.45;max-width:36ch;margin:0;font-weight:600}
+  .hero-sub .line .it{color:var(--accent);font-size:1.14em;font-weight:500}
+  .hero-now{text-align:right;font-family:"Archivo",sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.9}
+  .hero-now b{display:block;color:var(--ink);font-size:15px;letter-spacing:.1em}
+  .hero-now a{color:var(--gold)}
+  @media(max-width:680px){.hero-now{text-align:left}}
+  .hero-imgs{display:grid;grid-template-columns:1fr;gap:28px}
+  @media(min-width:900px){
+    .hero-imgs{grid-template-columns:7fr 5fr;gap:44px;align-items:start}
+    .hero-imgs figure:last-child{margin-top:96px}
+  }
+  .hero-imgs figure{margin:0;cursor:zoom-in}
+  .hero-imgs img{width:100%}
+  figcaption{font-size:12.5px;color:var(--muted);padding:12px 0 0;display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+  figcaption .t{font-family:"Archivo",sans-serif;font-weight:700;letter-spacing:.04em;color:var(--ink);text-transform:uppercase;font-size:12.5px}
+  figcaption .t span{font-family:"Pretendard Variable",sans-serif;font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted);margin-left:8px}
+  section{padding-top:128px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;
+    border-top:1px solid var(--ink);padding-top:18px;margin-bottom:44px}
+  .sec-head .no{font-family:"Archivo",sans-serif;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .sec-head h2{margin:6px 0 0;font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;
+    font-size:clamp(32px,5vw,58px);line-height:1;letter-spacing:-.01em}
+  .sec-head h2 span{font-family:"Pretendard Variable",sans-serif;font-size:15px;font-weight:600;color:var(--muted);margin-left:14px;letter-spacing:.02em;vertical-align:middle;text-transform:none}
+  .filters{display:flex;gap:4px 20px;flex-wrap:wrap;justify-content:flex-end}
+  @media(max-width:680px){.filters{justify-content:flex-start}}
+  .filters button{padding:6px 2px;border-bottom:1px solid transparent;
+    font-family:"Archivo",sans-serif;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .filters button i{font-style:normal;font-family:"Pretendard Variable",sans-serif;margin-left:5px;letter-spacing:0}
+  .filters button sup{color:var(--gold);font-size:10px;margin-left:3px}
+  .filters button:hover{color:var(--ink)}
+  .filters button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:44px 16px;align-items:start;grid-auto-flow:dense}
+  @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr);gap:96px 44px}}
+  .work{margin:0;cursor:zoom-in}
+  .work.wide{grid-column:span 2}
+  @media(min-width:900px){.work.drop{margin-top:72px}}
+  .work .ph{overflow:hidden;background:var(--line)}
+  .work img{width:100%;transition:transform .6s ease}
+  .work:hover img{transform:scale(1.025)}
+  .work figcaption{display:block;padding-top:14px;line-height:1.5}
+  .work .idx{font-family:"Archivo",sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--gold)}
+  .work .t{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase;margin-top:2px}
+  .work .t span{font-family:"Pretendard Variable",sans-serif;font-weight:500;text-transform:none;color:var(--muted);font-size:13.5px;margin-left:8px}
+  .work .d{display:block;font-size:12.5px;color:var(--muted)}
+  .work[hidden]{display:none}
+  .exhibit{margin-top:120px;background:var(--dark);color:var(--dark-ink);padding:88px 0 96px}
+  .exhibit .sec-head{border-top-color:var(--dark-ink)}
+  .exhibit .sec-head h2 span{color:var(--dark-muted)}
+  .exhibit .dates{font-family:"Archivo",sans-serif;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dark-muted);line-height:2;text-align:right}
+  .exhibit .dates b{color:var(--dark-ink)}
+  @media(max-width:680px){.exhibit .dates{text-align:left}}
+  .exh-grid{display:grid;gap:20px}
+  @media(min-width:900px){.exh-grid{grid-template-columns:7fr 5fr;gap:32px;align-items:start}
+    .exh-grid figure:nth-child(2){margin-top:64px}}
+  .exh-grid figure{margin:0}
+  @media(min-width:900px){.exh-grid figure.exh-wide{grid-column:span 2}}
+  .exh-grid img{width:100%}
+  .exh-grid figcaption{color:var(--dark-muted)}
+  .exh-grid figcaption .t{color:var(--dark-ink)}
+  /* Exhibition views: one tight mosaic rectangle — big view + wide view + two
+     squares, every cell filled, no empty side at any width. */
+  .exh-views{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .exh-views figure{margin:0;overflow:hidden;background:#161a17}
+  .exh-views img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .exh-views figure:hover img{transform:scale(1.03)}
+  .exh-views figure:nth-child(1){grid-column:span 2;aspect-ratio:4/3;order:1}
+  .exh-views figure:nth-child(2){grid-column:span 2;aspect-ratio:16/10;order:4}
+  .exh-views figure:nth-child(3){aspect-ratio:4/5;order:2}
+  .exh-views figure:nth-child(4){aspect-ratio:4/5;order:3}
+  @media(min-width:900px){
+    .exh-views{grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;
+      gap:12px;aspect-ratio:2/1}
+    .exh-views figure{aspect-ratio:auto}
+    .exh-views figure:nth-child(1){grid-column:1/3;grid-row:1/3;order:0}
+    .exh-views figure:nth-child(2){grid-column:3/5;grid-row:1;order:0}
+    .exh-views figure:nth-child(3){grid-column:3;grid-row:2;order:0}
+    .exh-views figure:nth-child(4){grid-column:4;grid-row:2;order:0}
+    /* second exhibition mirrors the mosaic so the two blocks don't repeat */
+    .exh-views.flip figure:nth-child(1){grid-column:3/5}
+    .exh-views.flip figure:nth-child(2){grid-column:1/3}
+    .exh-views.flip figure:nth-child(3){grid-column:1}
+    .exh-views.flip figure:nth-child(4){grid-column:2}
+  }
+  .exh-note{margin:16px 0 0;color:var(--dark-muted);font-size:12.5px;
+    font-family:"Archivo",sans-serif;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+  /* Art fairs: one section, one booth view per fair, tight 2x2 */
+  .fair-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 10px}
+  .fair-grid figure{margin:0}
+  .fair-grid .ph{overflow:hidden;background:#161a17;aspect-ratio:4/3}
+  .fair-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .fair-grid figure:hover img{transform:scale(1.03)}
+  .fair-grid figcaption{display:block;padding-top:12px;line-height:1.5}
+  .fair-grid .t{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;letter-spacing:.02em;color:var(--dark-ink);text-transform:uppercase}
+  .fair-grid .t span{font-family:"Pretendard Variable",sans-serif;font-weight:500;text-transform:none;color:var(--dark-muted);font-size:13px;margin-left:7px}
+  .fair-grid .d{display:block;font-size:12.5px;color:var(--dark-muted)}
+  @media(min-width:900px){.fair-grid{gap:44px 12px}.fair-grid .t{font-size:15px}}
+  .exh-intro{display:grid;gap:36px;margin-bottom:56px}
+  @media(min-width:900px){.exh-intro{grid-template-columns:400px 1fr;gap:64px;align-items:start}
+    .exh-intro .poster{position:sticky;top:88px}}
+  .exh-intro .poster{margin:0;max-width:400px}
+  .exh-intro .poster img{width:100%}
+  .curator-text{max-width:68ch}
+  .curator-text .kicker{font-family:"Archivo",sans-serif;font-size:12px;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+  .curator-text h3{margin:0 0 26px;font-family:"Noto Serif KR",serif;font-weight:600;
+    font-size:clamp(22px,3vw,30px);line-height:1.4}
+  .curator-text p{margin:0 0 1.35em;font-size:15.5px;line-height:1.95;color:#d8dcd6}
+  .curator-text .sign{margin-top:32px;padding-top:18px;border-top:1px solid var(--dark-line);
+    font-size:14px;color:var(--dark-muted);line-height:1.8}
+  .curator-text .sign b{color:var(--dark-ink);font-size:15px}
+  .note-grid{display:grid;gap:32px}
+  @media(min-width:900px){.note-grid{grid-template-columns:300px 1fr;gap:72px}
+    .note-side{position:sticky;top:96px;align-self:start}}
+  .note-side figure{margin:0 0 30px;max-width:480px}
+  .note-side figure img{width:100%;height:auto;display:block}
+  .note-side figcaption{padding-top:12px;line-height:1.5}
+  .note-side figcaption .t{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+  .note-side figcaption .t span{font-family:"Pretendard Variable",sans-serif;font-weight:500;text-transform:none;color:var(--muted);font-size:13px;margin-left:7px}
+  .note-side figcaption .d{display:block;font-size:12.5px;color:var(--muted)}
+  .note-side .big{font-family:"Cormorant Garamond","Noto Serif KR",serif;font-style:italic;font-weight:600;
+    font-size:clamp(32px,3.6vw,44px);line-height:1.18;margin:0}
+  .note-side .kr{margin:12px 0 0;font-weight:700;font-size:15px}
+  .note-side p{color:var(--muted);font-size:14px}
+  .note-side .en-line{font-family:"Archivo",sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-top:28px;line-height:2}
+  .lang{display:flex;gap:6px;margin-bottom:28px}
+  .lang button{padding:5px 18px;border:1px solid var(--line);border-radius:999px;
+    font-family:"Archivo",sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+  .lang button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .note-body{font-size:16px;line-height:1.95}
+  @media(min-width:1100px){.note-body{columns:2;column-gap:52px}}
+  .note-body p{margin:0 0 1.4em;break-inside:avoid}
+  .note-body p:first-child::first-letter{font-family:"Noto Serif KR",serif;font-size:2.4em;font-weight:600;line-height:1;float:left;padding:4px 10px 0 0;color:var(--accent)}
+  .note-body.en-text{font-size:15.5px;line-height:1.9}
+  .note-body.en-text p:first-child::first-letter{font-family:"Cormorant Garamond",serif}
+  .note-body[hidden]{display:none}
+  .collab{display:grid;gap:48px}
+  @media(min-width:900px){.collab{grid-template-columns:1.15fr .85fr;gap:72px}}
+  .rows{border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .row .y{font-family:"Archivo",sans-serif;font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--gold)}
+  .row b{font-size:16px}
+  .row p{margin:3px 0 0;color:var(--muted);font-size:14px}
+  .collab-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .collab-imgs figure{margin:0}
+  .collab-imgs img{width:100%;display:block;object-fit:cover}
+  .collab-imgs .pair img{aspect-ratio:366/518}
+  .collab-imgs .wide{grid-column:1/-1}
+  .collab-imgs .wide img{aspect-ratio:16/10;object-position:center 32%}
+  .collab-imgs figcaption{display:block}
+  .tv{margin-top:64px}
+  .tv-head{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--ink);padding-top:18px;margin-bottom:28px}
+  .tv-head h3{margin:0;font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;
+    font-size:clamp(24px,3.4vw,38px);line-height:1;letter-spacing:-.01em}
+  .tv-head span{font-size:14px;font-weight:600;color:var(--muted)}
+  .tv-grid{display:grid;gap:36px 16px}
+  @media(min-width:900px){.tv-grid{grid-template-columns:1fr 1fr;gap:16px 24px}}
+  .tv-grid figure{margin:0}
+  .tv-grid .wide{grid-column:1/-1}
+  .tv-grid img{width:100%}
+  .tv-grid figcaption{display:block;padding-top:14px;line-height:1.5}
+  .tv-grid .t{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+  .tv-grid .t span{font-family:"Pretendard Variable",sans-serif;font-weight:500;text-transform:none;color:var(--muted);font-size:13.5px;margin-left:8px}
+  .tv-grid .d{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+  /* Video / external links: a play disc in the middle, a sharp black tag
+     bottom-left — poster-like, no soft pill */
+  .ext-link{display:block}
+  .media{position:relative;display:block;overflow:hidden;background:#0b100e}
+  .media img{transition:transform .6s ease}
+  .ext-link:hover .media img,.video-wrap:hover video{transform:scale(1.03)}
+  .play-badge{position:absolute;top:50%;left:50%;z-index:2;width:68px;height:68px;
+    transform:translate(-50%,-50%);border-radius:50%;
+    background:rgba(11,16,14,.52);border:1.5px solid rgba(242,242,239,.9);
+    backdrop-filter:blur(5px);transition:background .25s,border-color .25s,transform .25s}
+  .play-badge::after{content:"";position:absolute;top:50%;left:54%;
+    transform:translate(-50%,-50%);border-style:solid;
+    border-width:10px 0 10px 17px;border-color:transparent transparent transparent #f2f2ef;
+    transition:border-left-color .25s}
+  .ext-link:hover .play-badge,.ext-link:focus-visible .play-badge,
+  .play-btn:hover .play-badge,.play-btn:focus-visible .play-badge{
+    background:#e8c87a;border-color:#e8c87a;transform:translate(-50%,-50%) scale(1.08)}
+  .ext-link:hover .play-badge::after,.ext-link:focus-visible .play-badge::after,
+  .play-btn:hover .play-badge::after,.play-btn:focus-visible .play-badge::after{
+    border-left-color:#0b100e}
+  .ext-tag{position:absolute;left:0;bottom:16px;z-index:2;
+    background:#0b100e;color:#f2f2ef;padding:9px 14px 9px 16px;
+    font-family:"Archivo",sans-serif;font-size:11px;font-weight:800;
+    letter-spacing:.22em;text-transform:uppercase;line-height:1;white-space:nowrap;
+    transition:background .25s,color .25s}
+  .ext-tag i{font-style:normal;color:#e8c87a;margin-left:8px;letter-spacing:0}
+  .ext-link:hover .ext-tag,.ext-link:focus-visible .ext-tag,
+  .play-btn:hover .ext-tag,.play-btn:focus-visible .ext-tag{background:#e8c87a;color:#0b100e}
+  .ext-link:hover .ext-tag i,.ext-link:focus-visible .ext-tag i,
+  .play-btn:hover .ext-tag i,.play-btn:focus-visible .ext-tag i{color:#0b100e}
+  .ext-link:hover figcaption .t{text-decoration:underline;text-underline-offset:4px}
+  .ext-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  @media(max-width:680px){
+    .play-badge{width:54px;height:54px}
+    .play-badge::after{border-width:8px 0 8px 14px}
+    .ext-tag{bottom:10px;padding:8px 11px 8px 13px;font-size:10px}}
+  /* Embedded ad films (from the artist's own Instagram highlights):
+     poster + play disc, controls appear once playing */
+  .video-wrap video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;
+    background:#0b100e;transition:transform .6s ease}
+  .video-wrap.playing video{transform:none}
+  .play-btn{position:absolute;inset:0;z-index:3;width:100%;height:100%;padding:0}
+  .play-btn:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+  .video-wrap.playing .play-btn{display:none}
+  .video-wrap.loading .play-badge{border-color:rgba(242,242,239,.35);border-top-color:#e8c87a;
+    background:rgba(11,16,14,.52);animation:video-spin .8s linear infinite}
+  .video-wrap.loading .play-badge::after{display:none}
+  @keyframes video-spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.video-wrap.loading .play-badge{animation:none}}
+  .cv{display:grid;gap:48px}
+  @media(min-width:900px){.cv{grid-template-columns:1fr 1fr;gap:48px 80px}}
+  .cv h3{margin:0 0 16px;font-family:"Archivo",sans-serif;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+  .cv h3 span{font-family:"Pretendard Variable",sans-serif;letter-spacing:.02em;color:var(--muted);font-weight:500;margin-left:8px}
+  .cv h3.mt{margin-top:44px}
+  .cv ul{list-style:none;margin:0;padding:0}
+  .cv li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:7px 0;border-bottom:1px dotted var(--line);font-size:14.5px}
+  .cv li .y{color:var(--muted);font-variant-numeric:tabular-nums;font-family:"Archivo",sans-serif;font-size:13px;padding-top:2px}
+  .cv li.more{color:var(--muted)}
+  footer.site{margin-top:124px;background:var(--dark);color:var(--dark-ink)}
+  .foot{padding:80px 20px calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  @media(min-width:900px){.foot{padding-left:44px;padding-right:44px}}
+  .foot .meta{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-family:"Archivo",sans-serif;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--dark-muted);
+    border-bottom:1px solid var(--dark-line);padding-bottom:16px}
+  .foot .big{font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;
+    font-size:clamp(42px,11vw,152px);line-height:.95;letter-spacing:-.02em;margin:28px 0 0}
+  .foot .big span{font-family:"Pretendard Variable",sans-serif;font-weight:700;font-size:.2em;color:var(--gold);letter-spacing:.04em;margin-left:.3em}
+  .foot-main{margin-top:44px}
+  .foot-photo{margin:0}
+  .foot-photo img{width:100%;display:block;object-fit:cover;object-position:50% 36%;aspect-ratio:16/10}
+  @media(min-width:860px){.foot-photo img{aspect-ratio:21/9;object-position:50% 38%}}
+  .foot-photo figcaption{padding-top:12px;font-size:12.5px;color:var(--dark-muted)}
+  .contact{display:grid;margin-top:40px}
+  @media(min-width:860px){.contact{grid-template-columns:repeat(2,1fr);gap:0 72px}}
+  .contact a{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--dark-line);font-size:15px;min-height:44px;align-items:center}
+  .contact a span{color:var(--dark-muted);font-family:"Archivo",sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .contact a:hover{color:var(--gold)}
+  .contact a .addr{display:inline-flex;align-items:center;color:inherit;font-family:inherit;
+    font-size:15px;font-weight:400;letter-spacing:0;text-transform:none}
+  .contact a .ext{display:inline-flex;align-items:center;justify-content:center;flex:none;
+    width:27px;height:27px;margin-left:11px;border:1px solid #3a443e;border-radius:999px;
+    font-size:13px;color:var(--gold);transition:background .25s,color .25s,border-color .25s}
+  .contact a:hover .ext{background:var(--gold);border-color:var(--gold);color:#14100a}
+  .legal{margin-top:52px;color:#6f7771;font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1020px);width:100%}
+  dialog::backdrop{background:rgba(242,240,235,.97)}
+  .lb{background:#fdfcf9;color:#101112;padding:18px;border:1px solid #e8e4db;
+    box-shadow:0 24px 80px rgba(60,52,38,.16)}
+  .lb img{width:100%;max-height:76vh;object-fit:contain;background:#efede7}
+  .lb-cap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;flex-wrap:wrap}
+  .lb-cap .t{font-family:"Archivo",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:#101112}
+  .lb-cap .t span{font-family:"Pretendard Variable",sans-serif;font-weight:500;text-transform:none;color:#6f6a61;margin-left:8px}
+  .lb-cap .d{color:#6f6a61;font-size:13px;display:block}
+  .lb-cap .count{font-family:"Archivo",sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;color:#a97c1f}
+  .lb-btns{display:flex;gap:6px;align-items:center}
+  .lb-btns button{width:44px;height:44px;border:1px solid #ddd8cf;border-radius:999px;font-size:17px;color:#101112}
+  .lb-btns button:hover{background:#101112;color:#fdfcf9;border-color:#101112}
+
+  /* Entrance: one work, one line, one door into paradise */
+  #gate{position:fixed;inset:0;z-index:100;background:#0b100e;color:#f2f2ef;
+    display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;
+    transition:opacity .9s ease,visibility .9s}
+  #gate.gone{opacity:0;visibility:hidden;pointer-events:none}
+  #gate .gate-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    object-position:50% 42%;opacity:.82;transform:scale(1.04);
+    transition:transform 2.4s cubic-bezier(.22,1,.36,1)}
+  #gate.ready .gate-img{transform:scale(1)}
+  #gate .gate-shade{position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(6,10,8,.42),rgba(6,10,8,.08) 38%,rgba(6,10,8,.16) 62%,rgba(6,10,8,.72))}
+  #gate .gate-top,#gate .gate-mid,#gate .gate-bot{position:relative;z-index:1}
+  .gate-top{display:flex;justify-content:space-between;gap:16px;padding:22px 20px;
+    font-family:"Archivo",sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(242,242,239,.85)}
+  @media(min-width:900px){.gate-top{padding:28px 44px}}
+  .gate-mid{text-align:center;padding:0 20px}
+  .gate-mid .gate-kr{margin:0 0 10px;font-size:14px;font-weight:600;letter-spacing:.42em;text-indent:.42em;color:rgba(242,242,239,.92)}
+  .gate-mid h2{margin:0;font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;
+    font-size:clamp(52px,12vw,164px);line-height:.94;letter-spacing:-.015em;text-shadow:0 2px 40px rgba(0,0,0,.35)}
+  .gate-mid .gate-line{margin:26px auto 0;font-family:"Archivo",sans-serif;font-weight:700;
+    font-size:clamp(15px,2.4vw,21px);letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;color:#e8c87a}
+  .gate-enter{margin-top:38px;display:inline-flex;align-items:center;gap:14px;
+    border:1px solid rgba(242,242,239,.75);border-radius:999px;padding:14px 30px;min-height:52px;
+    font-family:"Archivo",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#f2f2ef;
+    background:rgba(6,10,8,.28);backdrop-filter:blur(6px);transition:background .35s,color .35s,border-color .35s}
+  .gate-enter:hover,.gate-enter:focus-visible{background:#f2f2ef;color:#0b100e;border-color:#f2f2ef}
+  .gate-enter .arr{font-size:15px;letter-spacing:0}
+  .gate-bot{display:flex;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;padding:22px 20px calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    font-family:"Archivo",sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(242,242,239,.8)}
+  @media(min-width:900px){.gate-bot{padding-left:44px;padding-right:44px}}
+  body.gated{overflow:hidden}
+  /* World index under the hero: the three inhabitants, one line each */
+  .world{display:grid;gap:0;margin-top:72px;border-top:1px solid var(--ink)}
+  @media(min-width:900px){.world{grid-template-columns:repeat(3,1fr)}}
+  .world div{padding:22px 0 4px;border-bottom:1px solid var(--line)}
+  @media(min-width:900px){.world div{padding:26px 36px 10px 0;border-bottom:0}}
+  .world .w-no{font-family:"Archivo",sans-serif;font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--gold)}
+  .world h3{margin:8px 0 6px;font-size:19px;font-weight:700}
+  .world h3 span{font-family:"Archivo",sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-left:9px}
+  .world p{margin:0 0 18px;color:var(--muted);font-size:14px;line-height:1.75;max-width:32ch}
+  /* Paradise ambience toggle — appears once inside */
+  #bgm-toggle{position:fixed;right:18px;z-index:60;
+    bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:9px 15px;
+    border:1px solid var(--line);border-radius:999px;background:var(--bar);
+    backdrop-filter:blur(12px);color:var(--muted);
+    font-family:"Archivo",sans-serif;font-size:11px;font-weight:700;
+    letter-spacing:.18em;text-transform:uppercase;
+    opacity:0;visibility:hidden;transform:translateY(8px);pointer-events:none;
+    transition:opacity .6s ease,transform .6s ease,visibility .6s,color .25s,border-color .25s}
+  #bgm-toggle[hidden]{display:none}
+  #bgm-toggle.show{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+  #bgm-toggle:hover,#bgm-toggle:focus-visible{color:var(--ink);border-color:var(--gold)}
+  #bgm-toggle svg{width:16px;height:16px;flex:none}
+  #bgm-toggle .waves{transition:opacity .25s}
+  #bgm-toggle[aria-pressed="false"] .waves{opacity:0}
+  #bgm-toggle .slash{opacity:0;transition:opacity .25s}
+  #bgm-toggle[aria-pressed="false"] .slash{opacity:1}
+  @media(max-width:680px){#bgm-toggle{right:14px}}
+</style>
+</head>
+<body class="gated">
+<div id="gate" role="dialog" aria-modal="true" aria-label="입장 화면">
+  <img class="gate-img" src="assets/finding-paradise.jpg" alt="" />
+  <div class="gate-shade"></div>
+  <div class="gate-top"><span>Artist · Seoul</span><span>b. 1986</span></div>
+  <div class="gate-mid">
+    <p class="gate-kr">아이라최</p>
+    <h2>Aira Choi</h2>
+    <p class="gate-line">Finding Paradise</p>
+    <button type="button" class="gate-enter" id="gate-enter">Enter<span class="arr" aria-hidden="true">→</span>낙원으로 들어가기</button>
+  </div>
+  <div class="gate-bot" aria-hidden="true"></div>
+</div>
+<audio id="bgm" src="assets/paradise-bgm.mp3" loop preload="auto" autoplay playsinline></audio>
+<button type="button" id="bgm-toggle" aria-pressed="true" aria-label="배경음 끄기" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M11 5 6.5 9H3v6h3.5L11 19z" fill="currentColor" stroke="none"></path>
+    <path class="waves" d="M14.5 9.5a4 4 0 0 1 0 5"></path>
+    <path class="waves" d="M17 7a7.5 7.5 0 0 1 0 10"></path>
+    <path class="slash" d="M15 9.5l5 5M20 9.5l-5 5"></path>
+  </svg>
+  <span id="bgm-label">Sound On</span>
+</button>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">AIRA CHOI<span>아이라최</span></a>
+    <nav aria-label="주요 메뉴">
+      <a href="#works">Works</a>
+      <a href="#exhibition">Exhibition</a>
+      <a href="#note">Note</a>
+      <a href="#collab">Collab·CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-meta">
+      <span><b>Artist</b> · Seoul, Korea</span>
+      <span>Oil on Canvas — Ceramic</span>
+      <span>b. 1986</span>
+    </div>
+    <h1>
+      <span class="row">Aira</span>
+      <span class="row">Choi<span class="kr">아이라최</span></span>
+    </h1>
+    <div class="hero-sub">
+      <p class="line">흰 표범과 작은 여행자가 머무는 곳.<br /><span class="it">Finding Paradise</span></p>
+      <div class="hero-now">
+        <b>Inside Paradise · 낙원의 안쪽</b>
+        Gallery We, Seoul<br />2026. 10. 15 — 11. 14<br />
+        <a href="#works">Works 2026 ↓</a>
+      </div>
+    </div>
+    <div class="hero-imgs">
+      <figure data-open="7" tabindex="0" role="button" aria-label="낙원을 찾아서 크게 보기">
+        <img src="assets/finding-paradise.jpg" alt="낙원을 찾아서 — 폭포와 플라밍고, 흰 표범과 검은 표범이 있는 정글 오아시스 회화" />
+        <figcaption>
+          <span class="t">Finding Paradise<span>낙원을 찾아서</span></span>
+          <span>130.3 × 130.3 cm · Oil on canvas · 2026</span>
+        </figcaption>
+      </figure>
+      <figure data-open="20" tabindex="0" role="button" aria-label="달빛을 향해 크게 보기">
+        <img src="assets/toward-the-moonlight.jpg" alt="달빛을 향해 — 달빛 아래 설산의 흰 표범 회화" />
+        <figcaption>
+          <span class="t">Toward the Moonlight<span>달빛을 향해</span></span>
+          <span>116.8 × 91.0 cm · Oil on canvas · 2026</span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="world" aria-label="작품 세계">
+      <div><span class="w-no">I</span><h3>흰 표범<span>The White Leopard</span></h3>
+        <p>맹수이지만 평화로운 낙원에서는 눈과 코가 하트의 모양을 닮아간다. 강인함은 사랑스러움으로 번지고, 표범은 낙원을 지키는 수호자로 고요히 머문다.</p></div>
+      <div><span class="w-no">II</span><h3>작은 여행자<span>The Traveler</span></h3>
+        <p>사막의 열기와 바다의 깊이를 지나, 마침내 낙원에 닿는 작은 존재. 그 발걸음을 따라가다 보면 어느새 우리도 낙원의 안쪽에 서 있다.</p></div>
+      <div><span class="w-no">III</span><h3>오아시스<span>The Oasis</span></h3>
+        <p>아버지가 가꿔준 비밀의 정원에서 비롯된 풍경. 오래된 기억 위로 상상이 겹겹이 쌓이며, 현실 너머의 세계가 천천히 피어난다.</p></div>
+    </div>
+  </div>
+  <section id="works" class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="no">01 — Selected Works</div>
+        <h2>Works<span id="works-count">2026 · 32 works</span></h2>
+      </div>
+      <div>
+        <div class="filters" role="group" aria-label="Year" style="margin-bottom:8px">
+          <button type="button" data-year="2026" aria-pressed="true">2026<sup>32</sup></button>
+          <button type="button" data-year="2025" aria-pressed="false">2025<sup>33</sup></button>
+          <button type="button" data-year="2024" aria-pressed="false">2024<sup>20</sup></button>
+          <button type="button" data-year="2023" aria-pressed="false">2023<sup>42</sup></button>
+          <button type="button" data-year="2022" aria-pressed="false">2022<sup>25</sup></button>
+        </div>
+        <div class="filters" role="group" aria-label="Type">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="painting" aria-pressed="false">Painting</button>
+          <button type="button" data-filter="ceramic" aria-pressed="false">Ceramic</button>
+        </div>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section class="exhibit" id="exhibition">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="no">02 — Exhibition</div>
+          <h2>Inside Paradise<span>낙원의 안쪽</span></h2>
+        </div>
+        <div class="dates">
+          <b>2026. 10. 15 — 11. 14</b><br />
+          Gallery We · 갤러리위, 서울
+        </div>
+      </div>
+      <div class="exh-intro">
+        <figure class="poster">
+          <img src="assets/gallerywe-2026-poster.jpg" alt="갤러리위 개인전 《낙원의 안쪽 Inside Paradise》 전시 포스터" loading="lazy" />
+          <figcaption><span class="t">Poster</span><span>Gallery We · 2026</span></figcaption>
+        </figure>
+        <div class="curator-text">
+          <p class="kicker">Curatorial Text</p>
+          <h3>낙원의 안쪽</h3>
+          <p>아이라최가 그려온 ‘파라다이스’와 ‘오아시스’는 현실과 분리된 이상향이라기보다, 기억과 상상이 겹쳐 만들어진 또 하나의 세계에 가깝다. 이번 전시 《낙원의 안쪽》은 그 낙원의 풍경을 바라보는 데서 멈추지 않고, 작가가 만들어온 세계 안으로 들어가 그곳에 존재하는 다양한 풍경과 생명들을 마주한다.</p>
+          <p>화면에는 사막과 숲, 바다와 고원, 달빛과 황금빛 나무가 하나의 풍경처럼 펼쳐진다. 그 안에는 표범과 판다, 플라밍고, 새와 나비, 다양한 식물과 작은 여행자가 등장한다. 서로 다른 장소와 생명들은 현실에서는 쉽게 만날 수 없는 모습으로 한 화면에 공존하며 작가만의 낙원을 이룬다.</p>
+          <p>그중에서도 표범은 이 낙원을 지키는 수호자와 같은 존재다. 강하고 용맹한 맹수인 표범은 작가의 낙원 안에서 두려움의 대상이 아닌 신성하고 특별한 생명으로 나타난다. 특히 눈과 코를 하트 형태로 표현한 것은 작가의 작업에서 반복적으로 나타나는 특징으로, 강인함과 사랑스러움, 야생성과 따뜻함이라는 서로 다른 감각을 하나의 이미지 안에 담아낸다. 이처럼 작가의 낙원에서는 서로 다른 성격을 지닌 존재들이 각자의 모습으로 함께 어우러진다.</p>
+          <p>그 세계를 가로지르는 여행자 역시 그 안에 속한 존재다. 그는 낙원을 바라보는 외부자가 아니라, 사막을 걷고 산을 넘고 바다를 건너며 자연과 함께 그 세계를 경험한다. 여행자의 움직임을 따라가다 보면 관람자 역시 화면 바깥에서 낙원의 안쪽으로 들어가게 된다.</p>
+          <p>이 낙원의 풍경에는 작가의 개인적인 기억이 바탕에 놓여 있다. 어린 시절 아버지가 만들어준 ‘비밀의 정원’에서 경험한 자연은 시간이 지나며 기억과 상상이 더해진 풍경으로 변해갔다. 화면 속 오아시스는 실제 장소가 아니라, 기억 속 자연과 상상 속 세계가 만나 새롭게 만들어진 장소다. 그리고 작가는 이러한 기억과 상상의 풍경을 자신만의 방식으로 화면 위에 쌓아 올린다.</p>
+          <p>직접 제련한 금속 나이프를 이용해 유화 물감을 쌓아 올리는 작업 방식은 아이라최의 중요한 조형 언어다. 얇게 겹쳐진 물감의 층과 반복되는 나이프의 움직임은 독특한 마티에르를 형성하고, 풍경과 생명체에 깊이와 생생한 감각을 더한다. 나이프의 흔적과 물감의 축적은 기억과 상상 속에서 형성된 낙원이 화면 위에 구축되는 시간을 보여준다.</p>
+          <p>《낙원의 안쪽》에서 사막과 숲, 바다와 고원, 표범과 여행자, 금빛 나무와 다양한 생명체는 서로 연결되며 하나의 세계를 이룬다. 그곳에서는 현실에서 쉽게 공존하기 어려운 존재들이 서로를 배제하지 않고 각자의 모습으로 함께 살아간다.</p>
+          <p>아이라최의 낙원은 특정한 장소나 완성된 이상향이 아니다. 작가의 기억과 상상에서 시작된 이 세계는 작품을 통해 하나의 독립된 풍경으로 확장되고, 다시 그것을 바라보는 이의 기억과 상상 속에서 또 다른 낙원으로 이어진다.</p>
+          <p class="sign"><b>안나연</b> Nayeon Ahn<br />Curatorial Director, Gallery We</p>
+        </div>
+      </div>
+      <div class="exh-views">
+        <figure><img src="assets/gallerywe-2026-view-1.jpg" alt="갤러리위 《낙원의 안쪽》 전시 전경, 플라밍고 작품이 걸린 메인 공간과 옆 벽의 숲 작품" loading="lazy" style="object-position:58% 50%" /></figure>
+        <figure><img src="assets/gallerywe-2026-view-3.jpg" alt="갤러리위 《낙원의 안쪽》 전시 전경, 장미 정원 작품과 문 너머 소품들이 걸린 안쪽 벽" loading="lazy" style="object-position:50% 42%" /></figure>
+        <figure><img src="assets/exhibition-view-1.jpg" alt="갤러리위 《낙원의 안쪽》 전시 전경, 가을 단풍 작품과 도자 표범 좌대" loading="lazy" style="object-position:68% 50%" /></figure>
+        <figure><img src="assets/gallerywe-2026-view-2.jpg" alt="갤러리위 《낙원의 안쪽》 전시 전경, 입구에서 본 안쪽 전시실과 도자 표범 좌대" loading="lazy" style="object-position:62% 50%" /></figure>
+      </div>
+      <p class="exh-note">Exhibition Views · Gallery We, Seoul · 2026</p>
+      <div class="sec-head" style="margin-top:96px">
+        <div>
+          <div class="no">2025 — Solo Exhibition</div>
+          <h2>Beyond the Oasis<span>오아시스 너머</span></h2>
+        </div>
+        <div class="dates">
+          <b>2025. 10. 10 — 10. 28</b><br />
+          Space Um · 스페이스엄, 서울<br />
+          Solo Exhibition · 40 Paintings
+        </div>
+      </div>
+      <div class="exh-intro">
+        <figure class="poster">
+          <img src="assets/spaceum-2025-poster.jpg" alt="스페이스엄 개인전 《오아시스 너머 Beyond the Oasis》 전시 포스터" loading="lazy" />
+          <figcaption><span class="t">Poster</span><span>Space Um · 2025</span></figcaption>
+        </figure>
+        <div class="curator-text">
+          <p class="kicker">Exhibition Preface · 전시서문</p>
+          <h3>오아시스 너머, 천국을 찾아가는 여정</h3>
+          <p>아이라 최의 작업은 화려합니다. 표범, 핑크돌고래, 홍학, 판다와 같은 희귀동물과 다양한 열대식물이 어우러져 다채롭고 화려한 화면을 만들어 냅니다. 아프리카 초원이나 열대 밀림의 풍경화로 보이는 그녀의 작업들은 나체의 여인이 등장함으로써 작가가 묘사하는 대상이 현실이 아닌 낙원, 천국과 같은 이상향임을 말합니다.</p>
+          <p>그림 속 젊은 여인은 작가의 페르소나이자 작품의 아이덴티티를 명확하게 하는 중요한 캐릭터입니다. 그녀의 누드는 섹슈얼리티(sexuality)보다는 원초적 자유로움을 상징합니다. 에덴동산에서 선악과를 따먹기 이전의 하와(이브)처럼 벗고 있음에 대한 수치심이 없고 순수하며 동식물과 깊이 교감합니다. 옷을 입지 않고 있다는 것은 단순히 속박과 굴레를 벗어던진 것뿐만 아니라 세속적인 모든 것, 심지어 도덕적 규율과 규제마저도 초월한 진정한 자유로움을 상징합니다. 작가가 찾고 싶은 이데아의 모습입니다.</p>
+          <p>이번 전시에선 과거작과 확연히 다른 점들이 눈에 띕니다. 늘 열대식물이 있던 자리에 사과나무와 단풍나무, 자작나무, 수박, 호박, 딸기처럼 익숙한 식물들이 등장하고 토끼와 고양이, 사슴, 두루미 같은 토종동물들이 표범, 판다와 함께 어울립니다. 과거의 작가는 천국이나 파라다이스가 아주 멀리 있다고 여겼습니다. 찾기 쉽지 않은 곳에 있기에 고군분투하며 찾아가는 간절함을 쉽게 접하지 못하는 희귀 동식물로 비유했습니다.</p>
+          <p>그런데 나이가 들고 성숙해질수록 그 이상향이 막연히 멀리 있는 게 아니라 어쩌면 가까이에 있는 게 아닐까, 진정으로 원하는 게 무엇인지 생각할수록 나의 시선이 마음으로 향하고 있음을 깨닫게 됐습니다. 그 거리의 가까움을 우리에게 익숙한 토종 동식물로 대변한 것이지요. 이와 동시에 늘 꿈꿔온 낙원을 오아시스로 정의하며 갈증의 해소와 무더위를 피할 나무 그늘, 그것으로부터 오는 휴식이 진정한 천국임을 이야기함으로써 아이라 최의 작품세계가 세속적이고 유물론적인 쾌락을 너머 내면의 안온함을 추구함을 짐작하게 됩니다.</p>
+          <p class="sign"><b>스페이스엄 엄윤선 대표</b></p>
+        </div>
+      </div>
+      <div class="exh-views flip">
+        <figure><img src="assets/spaceum-2025-view-8.jpg" alt="스페이스엄 《오아시스 너머》 전시 전경, 양쪽 벽과 안쪽 정면 작품까지 보이는 전시장 전체" loading="lazy" style="object-position:50% 46%" /></figure>
+        <figure><img src="assets/spaceum-2025-view-1.jpg" alt="스페이스엄 《오아시스 너머》 전시 전경, 입구 쪽 벽의 큰 작품과 안쪽 전시 공간" loading="lazy" style="object-position:50% 52%" /></figure>
+        <figure><img src="assets/spaceum-2025-view-6.jpg" alt="스페이스엄 《오아시스 너머》 전시 전경, 플라밍고 작품이 걸린 벽면" loading="lazy" style="object-position:50% 38%" /></figure>
+        <figure><img src="assets/spaceum-2025-view-3.jpg" alt="스페이스엄 《오아시스 너머》 전시 전경, 좌대 위 도자 흰 표범과 벽면 작품들" loading="lazy" style="object-position:50% 64%" /></figure>
+      </div>
+      <p class="exh-note">Exhibition Views · Space Um, Seoul · 2025</p>
+      <div class="sec-head" style="margin-top:96px">
+        <div>
+          <div class="no">2023 — Solo Exhibition</div>
+          <h2>The Tale of the Highest Place<span>가장 높은 곳의 이야기</span></h2>
+        </div>
+        <div class="dates">
+          <b>2023. 12. 20 — 2024. 1. 14</b><br />
+          Gallery MHK · 갤러리MHK, 서울<br />
+          Solo Exhibition · 40 Paintings
+        </div>
+      </div>
+      <div class="exh-intro">
+        <figure class="poster">
+          <img src="assets/mhk-2023-poster.jpg" alt="갤러리MHK 개인전 《가장 높은 곳의 이야기 The Tale of the Highest Place》 전시 포스터" loading="lazy" />
+          <figcaption><span class="t">Poster</span><span>Gallery MHK · 2023</span></figcaption>
+        </figure>
+        <div class="curator-text">
+          <p class="kicker">Exhibition Text</p>
+          <h3>가장 높은 곳의 이야기</h3>
+          <p>코끝은 시리지만 오래도록 꿈꿔온 환상의 세계가 펼쳐질 것만 같은 낭만의 계절이 돌아왔다. 우리가 꿈꾸는 파라다이스는 어떠한 색과 풍경을 갖고 있을까. 이번 전시에서는 영원한 행복과 사랑이 존재하는 아이라 최 작가의 파라다이스를 소개한다. 작품 속에는 한 작은 여인이 파라다이스를 향한 여정을 묵묵히 이어간다. 끝없는 사막과 깊은 바다를 건너며 자연에 동화된 모습으로 용감하게 나아간다. 그가 도달한 궁극의 도착지는 드넓은 고원 사이로 만개한 꽃과 적도의 식물이 길게 뻗은 ‘오아시스’이다. 그곳에는 신성한 동물들이 노니며 낙원을 지키는 유일한 맹수이자 수호자인 사랑스러운 하트 모양의 코를 지닌 표범이 등장한다.</p>
+          <p>이렇듯 인공물이 사라진 대자연의 오아시스 풍경은 작가가 바라보는 세상의 축소판이다. 작가는 어릴 적 아버지가 만들어주신 비밀의 정원에서 식물들과 함께 호흡하고 동물들과 시간을 보내며 완벽한 사랑의 순간을 느끼게 되었다. 유년기의 기억이 밑그림이 되어 끝없는 상상력의 세계 속 자연물만이 존재하는 낙원에 다다르게 되었다. 누구에게나 무의식 속 꿈꿔 온 파라다이스가 있다. 영원한 사랑이 존재하는 아이라 최 작가의 파라다이스를 통해 가슴속 묻어두었던 당신의 낙원으로 여행을 떠나보길 바란다.</p>
+          <p>제 그림의 주인공인 흰 표범은 설산의 설표를 그린 작은 그림에서 처음으로 등장하였습니다. 이후 정열적인 색상들에 매료되어 뜨거운 사막과 오아시스를 지나며 끝없이 내달리듯 작업해 왔어요. 문득 열기가 가라앉고 담담한 용기가 생기는 순간이 오자, 파라다이스의 가장 높은 곳의 이야기를 그리고 싶어졌어요. 이번 전시는 저에게는 다음 단계로 나아가는 기준점이, 여러분에게는 겨울의 낭만을 즐기실 수 있는 순간이면 좋겠습니다.</p>
+          <p class="sign"><b>갤러리MHK</b> Gallery MHK · <b>아이라최</b> Aira Choi</p>
+        </div>
+      </div>
+      <div class="exh-views">
+        <figure><img src="assets/mhk-2023-view-1.jpg" alt="갤러리MHK 《가장 높은 곳의 이야기》 전시 전경, 긴 벽을 따라 작품이 걸린 전시장 전체" loading="lazy" style="object-position:50% 50%" /></figure>
+        <figure><img src="assets/mhk-2023-view-3.jpg" alt="갤러리MHK 《가장 높은 곳의 이야기》 전시 전경, 햇빛 드는 창 쪽으로 길게 이어지는 작품 벽" loading="lazy" style="object-position:50% 46%" /></figure>
+        <figure><img src="assets/mhk-2023-view-2.jpg" alt="갤러리MHK 《가장 높은 곳의 이야기》 전시 전경, 모서리 벽과 안쪽 전시 공간" loading="lazy" style="object-position:38% 50%" /></figure>
+        <figure><img src="assets/mhk-2023-view-4.jpg" alt="갤러리MHK 《가장 높은 곳의 이야기》 전시 전경, 설표 작품 네 점이 나란히 걸린 정면 벽" loading="lazy" style="object-position:50% 50%" /></figure>
+      </div>
+      <p class="exh-note">Exhibition Views · Gallery MHK, Seoul · 2023</p>
+      <div class="sec-head" style="margin-top:96px">
+        <div>
+          <div class="no">2023 — Solo Exhibition</div>
+          <h2>Blooming Oasis<span>블루밍 오아시스</span></h2>
+        </div>
+        <div class="dates">
+          <b>2023. 4. 15 — 4. 29</b><br />
+          Gallery Afternoon · 갤러리애프터눈, 서울<br />
+          Solo Exhibition · 1–2F
+        </div>
+      </div>
+      <div class="exh-intro">
+        <figure class="poster">
+          <img src="assets/afternoon-2023-poster.jpg" alt="갤러리애프터눈 개인전 《Blooming Oasis》 전시 포스터" loading="lazy" />
+          <figcaption><span class="t">Poster</span><span>Gallery Afternoon · 2023</span></figcaption>
+        </figure>
+        <div class="curator-text">
+          <p class="kicker">Exhibition Text</p>
+          <h3>Blooming Oasis</h3>
+          <p>파라다이스의 봄을 그린 개인전 ‘Blooming Oasis’. 이번 전시에 동백 시리즈를 처음 선보입니다.</p>
+          <p>Aira Choi imagines a place of wonder; a place of eternal love and bliss. A sprawling oasis free of civilization or human artifice, the utopian space is depicted with the Moon and the stars, sprawling plains and plateaus, mountains and lakes, dwelled-in by animals and plants that glimmer with sacred energy.</p>
+          <p>A leopard with a heart-shaped nose guards the garden. A panda is curious like a child. A flamingo in the water captures the pause of the crowd. The ladybug and butterfly are guides. The chameleon is an attentive, observant one. Choi’s paintings are an abstracted microcosm of the world she sees, and the one she imagines in her heart.</p>
+          <p>The oil colors are thin and layered, mostly using palette knife techniques. With each layer, the colors gain texture, depth, and liveliness.</p>
+          <p>Everyone pictures a particular paradise inside, according to Choi. Like a hidden treasure map, that perfect picture is not readily available until it is found in a moment of self-reflection; a reflection in her case, found on the Elysian oasis waters of her painted paradise.</p>
+          <p class="sign"><b>갤러리애프터눈</b> Gallery Afternoon</p>
+        </div>
+      </div>
+      <div class="exh-views flip">
+        <figure><img src="assets/afternoon-2023-view-1.jpg" alt="갤러리애프터눈 《Blooming Oasis》 전시 전경, 계단에서 본 2층 전시장 전체" loading="lazy" style="object-position:50% 50%" /></figure>
+        <figure><img src="assets/afternoon-2023-view-2.jpg" alt="갤러리애프터눈 《Blooming Oasis》 전시 전경, 2층 가벽과 안쪽 전시 공간" loading="lazy" style="object-position:50% 46%" /></figure>
+        <figure><img src="assets/afternoon-2023-view-3.jpg" alt="갤러리애프터눈 《Blooming Oasis》 전시 전경, 1층 모서리 벽의 큰 작품과 소품들" loading="lazy" style="object-position:62% 50%" /></figure>
+        <figure><img src="assets/afternoon-2023-view-4.jpg" alt="갤러리애프터눈 《Blooming Oasis》 전시 전경, 하트 작품 다섯 점이 나란히 걸린 벽면" loading="lazy" style="object-position:50% 50%" /></figure>
+      </div>
+      <p class="exh-note">Exhibition Views · Gallery Afternoon, Seoul · 2023</p>
+      <div class="sec-head" style="margin-top:96px">
+        <div>
+          <div class="no">2022 — Solo Exhibition</div>
+          <h2>Journey to Paradise<span>낙원으로의 여행</span></h2>
+        </div>
+        <div class="dates">
+          <b>2022. 7. 7 — 8. 3</b><br />
+          Bon Gallery · 본화랑, 서울<br />
+          Solo Exhibition
+        </div>
+      </div>
+      <div class="exh-intro">
+        <figure class="poster">
+          <img src="assets/bon-2022-poster.jpg" alt="본화랑 개인전 《낙원으로의 여행》 전시 포스터" loading="lazy" />
+          <figcaption><span class="t">Poster</span><span>Bon Gallery · 2022</span></figcaption>
+        </figure>
+        <div class="curator-text">
+          <p class="kicker">Exhibition Text · 전시 소개</p>
+          <h3>낙원으로의 여행</h3>
+          <p>본화랑은 7월 7일(목)부터 8월 3일(수)까지 아이라최 작가의 개인전 &lt;낙원으로의 여행&gt;을 개최하여 고대 전설 중 하나인 지상낙원을 모티브로 한 신비롭고 사랑스러운 작품들을 소개한다.</p>
+          <p>아이라최 작가는 상상 속에 존재하는 미지의 낙원을 그린다. 생(生)의 근원적 질문에서 시작된 유토피아의 세계는 만물의 형상과 대자연의 원형적 상징을 통해 구현된다. 작품 속에는 신성한 동식물, 달과 별, 고원과 대지, 산맥과 호수가 등장하며 신비롭고 아름다운 풍경이 펼쳐진다. 자유로운 몸짓의 맹수들, 환상의 대지 그리고 그 세계를 탐험하는 여인은 저마다 순수, 생명, 풍요, 자유 등의 상징성을 내포한다.</p>
+          <p>숨 쉬는 대자연과 생명의 아름다움이 조화를 이루는 신비의 낙원은 완전무결한 이상적 공간으로써 만물과 인간이 긴밀하게 연결된 평화로운 세계이다. 이 풍요의 낙원 속 자연 만물은 경건과 존중의 대상으로서 인간과의 완벽한 조화와 균형을 이루고 있으며, 서로 간의 어우러지는 모습은 영원한 행복과 사랑이 존재하는 유토피아적 세계를 보여준다.</p>
+          <p>그림을 그릴 때 붓을 사용하는 것이 일반적이지만 아이라최 작가는 유화 물감을 나이프로 얇게 겹쳐 올리며 채색한다. 금속 디자인 전공을 한 작가는 나이프를 자유자재로 사용하여 화면에 툭툭 물감을 쌓는다. 부드러우면서도 힘 있는 터치와 여러 겹으로 블렌딩된 섬세한 표현은 그림의 질감과 입체감을 한층 독특하게 한다. 더불어 높은 명도와 채도가 섞인 색의 사용은 선명하고 화려한 느낌을 고조시켜 이국적인 분위기를 조성한다. 작가 특유의 생동감 넘치는 색채 표현은 보는 이로 하여금 신비롭고 환상적인 낙원 이야기에 몰입하게 한다.</p>
+          <p>존재할 수도 존재하지 않을 수도 있는 낙원이라는 특별한 가공의 장소는 누구나 꿈꾸는 대상이다. 특히 시대가 어려울수록 풍요와 안락함을 누리는 신비의 세계에 대한 환상은 강해진다. 아이라최 작가는 때때로 어두운 현실이나 불만족스러운 삶에서 잠시나마 벗어나 설렘 가득한 낙원으로의 여행으로 우리를 초대한다. 신비로운 상상으로 가득한 아름다운 지상낙원의 이야기를 통해 행복과 사랑의 충만한 감정을 느끼는 시간이 되길 바란다.</p>
+          <p class="sign"><b>본화랑 이지연 디렉터</b></p>
+        </div>
+      </div>
+      <div class="exh-views">
+        <figure><img src="assets/bon-2022-view-1.jpg" alt="본화랑 《낙원으로의 여행》 전시 전경, 양쪽 벽과 안쪽 정면까지 보이는 전시장 전체" loading="lazy" style="object-position:50% 50%" /></figure>
+        <figure><img src="assets/bon-2022-view-2.jpg" alt="본화랑 《낙원으로의 여행》 전시 전경, 작품들이 걸린 정면 벽 전체" loading="lazy" style="object-position:50% 46%" /></figure>
+        <figure><img src="assets/bon-2022-view-3.jpg" alt="본화랑 《낙원으로의 여행》 전시 전경, 하트 소품이 걸린 벽과 긴 전시 공간" loading="lazy" style="object-position:72% 50%" /></figure>
+        <figure><img src="assets/bon-2022-view-4.jpg" alt="본화랑 《낙원으로의 여행》 전시 전경, 반대쪽에서 본 전시장 전체" loading="lazy" style="object-position:42% 50%" /></figure>
+      </div>
+      <p class="exh-note">Exhibition Views · Bon Gallery, Seoul · 2022</p>
+      <div class="sec-head" style="margin-top:96px">
+        <div>
+          <div class="no">Art Fairs</div>
+          <h2>Art Fairs<span>아트페어</span></h2>
+        </div>
+        <div class="dates">
+          Seoul · Busan · Fukuoka
+        </div>
+      </div>
+      <div class="fair-grid">
+        <figure>
+          <div class="ph"><img src="assets/kiaf-2023-view-2.jpg" alt="키아프 서울 2023 부스 전경, 양쪽 벽에 걸린 아이라최 표범 작품들" loading="lazy" style="object-position:50% 40%" /></div>
+          <figcaption><span class="t">Kiaf Seoul<span>키아프 서울</span></span><span class="d">하나아트갤러리, COEX</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph"><img src="assets/artbusan-2022-view-2.jpg" alt="아트부산 2022 본화랑 부스 전경, 플라밍고 작품이 걸린 벽면과 관람객" loading="lazy" style="object-position:58% 50%" /></div>
+          <figcaption><span class="t">Art Busan<span>아트부산</span></span><span class="d">본화랑, BEXCO</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph"><img src="assets/hwarang-2022-view-4.jpg" alt="2022 화랑미술제 본화랑 부스 벽면, 튤립·해바라기·플라밍고와 표범 작품 여섯 점이 걸린 전경" loading="lazy" style="object-position:50% 50%" /></div>
+          <figcaption><span class="t">Korea Galleries Art Fair<span>화랑미술제</span></span><span class="d">본화랑, SETEC</span></figcaption>
+        </figure>
+        <figure>
+          <div class="ph"><img src="assets/afaf-2024-view-1.jpg" alt="아트페어아시아 후쿠오카 2024 SPACE HI 부스 전경, 벽면을 채운 아이라최 표범 작품들" loading="lazy" style="object-position:58% 44%" /></div>
+          <figcaption><span class="t">Art Fair Asia Fukuoka<span>아트페어아시아 후쿠오카</span></span><span class="d">SPACE HI, Fukuoka</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section id="note" class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="no">03 — Artist Note</div>
+        <h2>Note<span>2026</span></h2>
+      </div>
+    </div>
+    <div class="note-grid">
+      <div class="note-side">
+        <figure>
+          <img src="assets/artist-studio-profile.jpg" alt="작업실에서 초록빛 숲과 표범들이 그려진 그림 앞에 앉은 아이라최 작가" loading="lazy" />
+          <figcaption><span class="t">Aira Choi<span>아이라최</span></span><span class="d">작업실에서</span></figcaption>
+        </figure>
+        <p class="big">Finding<br />Paradise</p>
+        <p class="kr">파라다이스를 찾아서</p>
+        <p>홍익대학교 금속조형디자인과 학사(2010)·석사(2014). 끝을 뾰족하게 다듬은 금속 나이프로
+           유화 물감을 얇게 겹쳐 쌓아 낙원을 그려나갑니다.</p>
+        <p class="en-line">Metal knife painting<br />Hongik University, MFA 2014</p>
+      </div>
+      <div>
+        <div class="lang" role="group" aria-label="작가노트 언어">
+          <button type="button" data-lang="kr" aria-pressed="true">한국어</button>
+          <button type="button" data-lang="en" aria-pressed="false">English</button>
+        </div>
+        <div class="note-body" id="note-kr">
+          <p>인간은 어디에서 와서 어디로 가는가. 누구나 한 번쯤 떠올렸을 이 질문 앞에서 예술가는 어떤 해답을 내놓을 수 있을까. 나는 이 질문에 끝없이 물음표를 던지며 시공간과 생(生)에 얽매임이 없는 나의 파라다이스를 그린다.</p>
+          <p>신성한 동물들이 노니는 그곳에는 금빛 눈과 하트 형태로 변한 붉은 코를 지닌 흰 표범들이 여행자를 맞이한다. 싸울 필요가 없는 세계에서 표범의 눈과 코는 하트의 형태로 변해 있다. 검은 표범은 흰 표범의 연인이자 친구로 등장하며, 이 세계의 균형을 이룬다. 그림 속에는 한 작은 여인이 등장한다. 그는 깎아지르는 바위산과 끝없는 사막을 지나고, 깊은 강과 바다를 건너며 인고의 순간에도 묵묵히 여정을 이어간다. 때로는 표범의 등에 몸을 싣고, 식물에 걸터앉아 대자연을 바라보거나 초원과 바닷가에서 잠시 쉼을 누린다.</p>
+          <p>그가 도달한 궁극의 도착지는 드넓은 고원 사이로 꽃과 적도의 식물이 만개한 오아시스이다. 풍요를 상징하는 황금 잎의 거대한 나무와 만개한 식물들은 조화로운 이상향의 풍경을 이룬다. 원형을 그리며 유영하는 고래상어는 보이지 않는 질서를, 판다와 플라밍고는 서로 다른 존재들의 공존을 나타낸다. 나비와 작은 새는 여행자를 안내하며 여정을 함께한다. 인공물이 사라진 이 오아시스는 내가 바라보는 세상의 축소판이다.</p>
+          <p>이러한 자연 중심의 세계관은 어린 시절 아버지가 만들어주신 비밀의 정원에서 비롯되었다. 자연과 함께한 기억은 지금도 나의 작업에서 이상과 현실을 잇는 에스키스로 작용한다. 작품은 유화 물감을 금속 나이프로 얇게 겹쳐 올리는 방식으로 완성된다. 금속 조형을 전공한 나는 끝을 뾰족하게 다듬은 금속 나이프로 물감을 블렌딩하고, 한 겹, 또 한 겹의 반복 속에서 낙원을 향한 여정을 이어간다.</p>
+          <p>누구에게나 가슴 속에는 자신만의 파라다이스가 있다. 나의 오아시스가 그림을 마주한 이의 기억 속 낙원에 작은 파동을 일으키기를 바란다.</p>
+        </div>
+        <div class="note-body en-text" id="note-en" hidden>
+          <p>Where do humans come from, and where are we going? Faced with these questions that almost everyone has pondered at least once, what answer can an artist offer? I continue to place question marks before these questions as I paint my own paradise, a place unbound by time, space, or the confines of life.</p>
+          <p>In that place where sacred animals roam, white leopards with golden eyes and red noses transformed into heart shapes welcome the traveler. In a world where there is no need to fight, the eyes and noses of the leopards have transformed into the shape of hearts. The black leopard appears as the lover and friend of the white leopard, creating a balance in this world. A small woman appears. She passes through sheer rocky mountains and endless deserts, crosses deep rivers and seas, and quietly continues her journey even in moments of hardship. At times, she rides on the back of a leopard, sits on plants and gazes at the great nature, or takes a brief rest in the grasslands and by the seaside.</p>
+          <p>Her ultimate destination is an oasis where flowers and equatorial plants bloom in abundance among vast plateaus. A great tree with golden leaves, symbolizing abundance, and the flourishing plants create a harmonious landscape of an ideal world. The whale shark swimming in circles represents an invisible order, while the panda and flamingo represent the coexistence of different beings. Butterflies and small birds guide the traveler and accompany her on the journey. This oasis, where all traces of artificiality have disappeared, is a miniature version of the world as I see it.</p>
+          <p>This nature-centered worldview originated in a secret garden my father created for me when I was a child. The memories of being with nature still serve as an esquisse connecting the ideal and reality in my work. My paintings are completed by thinly layering oil paint with a metal knife. As a metal sculpture major, I hone the tip of a metal knife to a point and use it to blend the paint, continuing the journey toward paradise through the repetition of one layer, then another.</p>
+          <p>Everyone carries a paradise of their own in their heart. I hope my oasis creates a small ripple in the paradise held in the memory of those who encounter my paintings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="collab" class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="no">04 — Collaboration</div>
+        <h2>Collaboration</h2>
+      </div>
+      <a class="sec-jump" href="#cv">CV ↓</a>
+    </div>
+    <div class="collab">
+      <div class="rows">
+        <div class="row"><span class="y">2021—</span><div><b><span class="en">Tegrino × Bang &amp; Olufsen</span></b><p>독일 Tegrino와 스피커 커버 디자인 협업, 유럽 판매. 〈Frida x Aira〉, 〈Toward the Moonlight〉 등.</p></div></div>
+        <div class="row"><span class="y">2023</span><div><b>신한카드 <span class="en">Shinhan Card</span></b><p>KBS2 〈노머니노아트〉 우승작 《Hidden Utopia》 카드 디자인 에디션.</p></div></div>
+        <div class="row"><span class="y">2023</span><div><b>KBS2 〈노머니노아트〉 3회 우승</b></div></div>
+        <div class="row"><span class="y">2022</span><div><b>신세계인터내셔날 아트빌리지</b><p>기획전 참여, 브랜드 영상 라이브 페인팅.</p></div></div>
+        <div class="row"><span class="y">2021</span><div><b>SBS 〈펜트하우스 3〉</b><p>심수련 화실 작품 10여 점 협찬.</p></div></div>
+        <div class="row"><span class="y">2019</span><div><b><span class="en">GS SHOP</span> 광고</b><p>아티스트 콜라보레이션 광고 출연.</p></div></div>
+        <div class="row"><span class="y">2018</span><div><b><span class="en">VIVLAS</span> 코스메틱 광고</b><p>캔버스에 카네이션을 그리는 콜라보 영상 출연.</p></div></div>
+        <div class="row"><span class="y">2016</span><div><b>tvN 〈굿와이프〉</b><p>작품 협찬.</p></div></div>
+      </div>
+      <div class="collab-imgs">
+        <figure class="pair">
+          <a class="ext-link" href="https://tegrino.co/blogs/journal/toward-the-moonlight" rel="noopener" aria-label="뱅앤올룹슨 협업 페이지로 이동">
+            <span class="media">
+              <img src="assets/collab-bang-olufsen-frida.jpg" alt="뱅앤올룹슨 스피커 커버에 적용된 아이라최의 〈Frida x Aira〉 — 프리다 칼로와 양쪽의 흰 표범, 초록 잎이 그려진 원형 커버" loading="lazy" />
+              <span class="ext-tag">View<i aria-hidden="true">↗</i></span>
+            </span>
+            <figcaption><span class="t">Bang &amp; Olufsen<span>〈Frida x Aira〉 커버</span></span></figcaption>
+          </a>
+        </figure>
+        <figure class="pair">
+          <a class="ext-link" href="https://www.youtube.com/watch?v=PeZSBY9Cp68" rel="noopener" aria-label="신한카드 아이라최 작가 인터뷰 유튜브 영상으로 이동">
+            <span class="media">
+              <img src="assets/collab-shinhan.jpg" alt="신한카드 플리 — KBS2 노머니노아트 우승 작품이 담긴 아이라최 디자인 신용카드" loading="lazy" />
+              <span class="play-badge" aria-hidden="true"></span>
+              <span class="ext-tag">Interview<i aria-hidden="true">↗</i></span>
+            </span>
+            <figcaption><span class="t">Shinhan Card<span>신한카드 인터뷰 · 2023</span></span></figcaption>
+          </a>
+        </figure>
+      </div>
+    </div>
+    <div class="tv">
+      <div class="tv-head"><h3>On TV</h3><span>방송</span></div>
+      <div class="tv-grid">
+        <figure>
+          <div class="media video-wrap">
+            <video src="assets/collab-penthouse-main.mp4" poster="assets/collab-penthouse-main.jpg" preload="metadata" playsinline aria-label="SBS 〈펜트하우스 3〉 심수련 화실 장면 영상 — 낮의 화실 큰 창 옆에서 이야기 나누는 두 사람과 오른쪽 벽 가득한 해바라기·표범 작품들"></video>
+            <button type="button" class="play-btn" aria-label="SBS 〈펜트하우스 3〉 화실 장면 영상 재생">
+              <span class="play-badge" aria-hidden="true"></span>
+              <span class="ext-tag">Play<i aria-hidden="true">0:08</i></span>
+            </button>
+          </div>
+          <figcaption><span class="t">The Penthouse 3<span>SBS 〈펜트하우스 3〉 · 2021</span></span><span class="d">심수련 화실 작품 10여 점 협찬</span></figcaption>
+        </figure>
+        <figure>
+          <a class="ext-link" href="https://www.youtube.com/watch?v=uOJCAOZaNew" rel="noopener" aria-label="KBS 노머니노아트 아이라최 작가 작품 유튜브 영상으로 이동">
+            <span class="media">
+              <img src="assets/collab-nomoney-paradise.jpg" alt="KBS2 〈노머니노아트〉 방송 장면 — 열대 식물과 꽃 프레임 속에서 웃는 아이라최와 장미·표범 작품" loading="lazy" />
+              <span class="play-badge" aria-hidden="true"></span>
+              <span class="ext-tag">Watch<i aria-hidden="true">↗</i></span>
+            </span>
+            <figcaption><span class="t">No Money No Art<span>KBS2 〈노머니노아트〉 · 2023</span></span><span class="d">3회 우승 — 파라다이스를 여행하는 작가</span></figcaption>
+          </a>
+        </figure>
+      </div>
+    </div>
+    <div class="tv">
+      <div class="tv-head"><h3>Advertisement</h3><span>광고</span></div>
+      <div class="tv-grid">
+        <figure class="wide">
+          <div class="media video-wrap">
+            <video src="assets/collab-shinsegae.mp4" poster="assets/collab-shinsegae.jpg" preload="metadata" playsinline aria-label="신세계인터내셔날 브랜드 영상 — 작업실에서 표범과 플라밍고 작품을 그리는 아이라최 작가"></video>
+            <button type="button" class="play-btn" aria-label="신세계인터내셔날 브랜드 영상 재생">
+              <span class="play-badge" aria-hidden="true"></span>
+              <span class="ext-tag">Play<i aria-hidden="true">1:31</i></span>
+            </button>
+          </div>
+          <figcaption><span class="t">Shinsegae International<span>신세계인터내셔날 아트빌리지 · 2022</span></span><span class="d">Jane &amp; Claire 브랜드 필름 — 작업실 페인팅</span></figcaption>
+        </figure>
+        <figure>
+          <div class="media video-wrap">
+            <video src="assets/collab-gsshop.mp4" poster="assets/collab-gsshop.jpg" preload="metadata" playsinline aria-label="GS SHOP 아티스트 콜라보레이션 광고 영상 — 큰 캔버스에 파란 물감을 칠하는 아이라최 작가"></video>
+            <button type="button" class="play-btn" aria-label="GS SHOP 광고 영상 재생">
+              <span class="play-badge" aria-hidden="true"></span>
+              <span class="ext-tag">Play<i aria-hidden="true">0:15</i></span>
+            </button>
+          </div>
+          <figcaption><span class="t">GS SHOP<span>아티스트 콜라보레이션 광고 · 2019</span></span><span class="d">페인팅</span></figcaption>
+        </figure>
+        <figure>
+          <div class="media video-wrap">
+            <video src="assets/collab-vivlas.mp4" poster="assets/collab-vivlas.jpg" preload="metadata" playsinline aria-label="VIVLAS 비브라스 코스메틱 광고 영상 — 캔버스에 카네이션을 그리는 아이라최 작가"></video>
+            <button type="button" class="play-btn" aria-label="VIVLAS 광고 영상 재생">
+              <span class="play-badge" aria-hidden="true"></span>
+              <span class="ext-tag">Play<i aria-hidden="true">0:15</i></span>
+            </button>
+          </div>
+          <figcaption><span class="t">VIVLAS<span>비브라스 코스메틱 광고 · 2018</span></span><span class="d">캔버스에 그린 카네이션</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section id="cv" class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="no">05 — Curriculum Vitae</div>
+        <h2>CV</h2>
+      </div>
+      <a class="sec-jump" href="#collab">↑ Collaboration</a>
+    </div>
+    <div class="cv">
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li><span class="y">2014</span><span>홍익대학교 금속조형디자인과 석사 졸업</span></li>
+          <li><span class="y">2010</span><span>홍익대학교 금속조형디자인과 졸업</span></li>
+        </ul>
+        <h3 class="mt">Solo Exhibitions</h3>
+        <ul>
+          <li><span class="y">2026</span><span>Inside Paradise · 갤러리위, 서울</span></li>
+          <li><span class="y">2025</span><span>오아시스 너머 · 스페이스엄, 서울</span></li>
+          <li><span class="y">2025</span><span>비밀의 낙원 · 포브갤러리, 서울</span></li>
+          <li><span class="y">2024</span><span>Snow Paradise · 아트태그 서울역, 서울</span></li>
+          <li><span class="y">2023</span><span>The Tale of the Highest Place · 갤러리 MHK, 서울</span></li>
+          <li><span class="y">2023</span><span>Blooming Oasis · 갤러리애프터눈, 서울</span></li>
+          <li><span class="y">2022</span><span>낙원으로의 여행 · 본화랑, 서울</span></li>
+          <li><span class="y">2021</span><span>PARADISE · 갤러리 라메르, 서울</span></li>
+          <li><span class="y">2021</span><span>낙원 여행 · 현대백화점, 서울</span></li>
+          <li><span class="y">2020</span><span>샴발라의 여행자가 되어 · YTN 갤러리, 서울</span></li>
+          <li><span class="y">2019</span><span>Aira’s Room in Maru · 마루아트센터, 서울</span></li>
+          <li><span class="y">2019</span><span>샴발라의 여행자 · 인사아트센터, 서울</span></li>
+          <li><span class="y">2016</span><span>Polaris Loves the Full Moon · 팔레드서울, 서울</span></li>
+          <li class="more"><span class="y"></span><span>외 5회</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Group Exhibitions</h3>
+        <ul>
+          <li><span class="y">2026</span><span>아이라최, 심주하 2인전 · 새마을금고 MG갤러리, 울산</span></li>
+          <li><span class="y">2026</span><span>연희아트페어 · 인테그랄갤러리, 서울</span></li>
+          <li><span class="y">2025</span><span>아이라최, 이록 2인전 · 스페이스후암23, 서울</span></li>
+          <li><span class="y">2024</span><span>더플레이스 · 이음더플레이스, 서울</span></li>
+          <li><span class="y">2023</span><span>아이라최, 유충목 2인전 · 프린트베이커리, 서울</span></li>
+          <li><span class="y">2023</span><span>Beyond my dreams · 비디갤러리, 서울</span></li>
+          <li><span class="y">2023</span><span>노머니노아트 컬렉션 · 아리아갤러리, 대전</span></li>
+          <li><span class="y">2023</span><span>크리스마스 아트 · 이세탄백화점, 도쿄</span></li>
+          <li><span class="y">2022</span><span>디스커버리즈 · 헤럴드아트데이, 서울</span></li>
+          <li><span class="y">2022</span><span>A Tale of Your Fairy · 갤러리애프터눈, 서울</span></li>
+          <li class="more"><span class="y"></span><span>외 180여 회</span></li>
+        </ul>
+        <h3 class="mt">Art Fairs</h3>
+        <ul>
+          <li><span class="y">2026</span><span>아트 하노이 · 본화랑, 하노이 (12.10–13) · 인천아트페어 · 갤러리위</span></li>
+          <li><span class="y">2024</span><span>아트페어아시아 후쿠오카 · 뱅크아트페어 싱가폴</span></li>
+          <li><span class="y">2023</span><span>키아프 서울 · 어반브레이크 · 울산 아트페어</span></li>
+          <li><span class="y">2022</span><span>아트부산 · 화랑미술제 · 조형아트페어</span></li>
+          <li><span class="y">2021</span><span>대구아트페어 · 상하이 AART · 부산국제화랑아트페어</span></li>
+          <li class="more"><span class="y"></span><span>외 40여 회</span></li>
+        </ul>
+        <h3 class="mt">Collections</h3>
+        <ul>
+          <li><span class="y"></span><span>서울시 박물관과 · 강릉문화재단 명주예술마당 · 영진철강 미술관 · MK JAPAN 등</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site" id="contact">
+  <div class="wrap foot">
+    <div class="meta">
+      <span>Contact</span>
+      <span>Seoul, Korea</span>
+    </div>
+    <p class="big">Aira Choi<span>아이라최</span></p>
+    <div class="foot-main">
+      <figure class="foot-photo">
+        <img src="assets/artist-gallerywe-profile.jpg" alt="갤러리위 전시장에서 플라밍고와 표범이 그려진 작품 옆에 선 아이라최 작가" loading="lazy" />
+        <figcaption>갤러리위 《낙원의 안쪽》 · 2026</figcaption>
+      </figure>
+      <div class="contact">
+        <a href="https://www.saatchiart.com/airachoi" rel="noopener"><span>Saatchi Art</span><span class="addr">saatchiart.com/airachoi<span class="ext" aria-hidden="true">↗</span></span></a>
+        <a href="https://www.instagram.com/aira_choi" rel="noopener"><span>Instagram</span><span class="addr">@aira_choi<span class="ext" aria-hidden="true">↗</span></span></a>
+        <a href="https://www.instagram.com/airachoi_art" rel="noopener"><span>Works Archive</span><span class="addr">@airachoi_art<span class="ext" aria-hidden="true">↗</span></span></a>
+        <a href="https://www.instagram.com/airachoi_atelier" rel="noopener"><span>Art Class</span><span class="addr">@airachoi_atelier<span class="ext" aria-hidden="true">↗</span></span></a>
+        <a href="mailto:hyunaechoi@naver.com"><span>Email</span><span class="addr">hyunaechoi@naver.com<span class="ext" aria-hidden="true">↗</span></span></a>
+        <a href="mailto:artistairachoi@gmail.com"><span>Email · Global</span><span class="addr">artistairachoi@gmail.com<span class="ext" aria-hidden="true">↗</span></span></a>
+        <a href="https://m.blog.naver.com/airachoi" rel="noopener"><span>Blog</span><span class="addr">blog.naver.com/airachoi<span class="ext" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Aira Choi 아이라최</span>
+      <span>모든 작품의 저작권은 작가에게 있습니다.</span>
+    </div>
+  </div>
+</footer>
+<dialog id="lb" aria-label="작품 크게 보기">
+  <div class="lb">
+    <img id="lb-img" src="assets/finding-paradise.jpg" alt="낙원을 찾아서" />
+    <div class="lb-cap">
+      <div><span class="t" id="lb-title"></span><span class="d" id="lb-detail"></span></div>
+      <div class="lb-btns">
+        <span class="count" id="lb-count"></span>
+        <button type="button" id="lb-prev" aria-label="이전 작품">←</button>
+        <button type="button" id="lb-next" aria-label="다음 작품">→</button>
+        <button type="button" id="lb-close" aria-label="닫기">✕</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script>
+var WORKS = [
+  {img:"assets/garden-of-light.jpg", kr:"빛의 정원", en:"Garden of Light", d:"72.7 × 90.9 cm (30F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/path-of-flowers.jpg", kr:"꽃길", en:"Path of Flowers", d:"72.7 × 60.6 cm (20F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/yellow-garden.jpg", kr:"노란 정원", en:"Yellow Garden", d:"60.6 × 60.6 cm (20S) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/pink-garden.jpg", kr:"분홍빛 정원", en:"Pink Garden", d:"60.6 × 60.6 cm (20S) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/flower-at-the-summit.jpg", kr:"정상에 핀 꽃", en:"Flower at the Summit", d:"53.0 × 45.5 cm (10F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/love.jpg", kr:"사랑", en:"Love", d:"72.7 × 60.6 cm (20F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/leopards-of-paradise.jpg", kr:"낙원의 표범들", en:"Leopards of Paradise", d:"162.2 × 130.3 cm (100F) · Oil on canvas · 2026", type:"painting", wide:true},
+  {img:"assets/finding-paradise.jpg", kr:"낙원을 찾아서", en:"Finding Paradise", d:"130.3 × 130.3 cm (100S) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/beyond-the-edge.jpg", kr:"가장자리 너머", en:"Beyond the Edge", d:"116.8 × 91.0 cm (50F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/guardian-moss-forest.jpg", kr:"이끼숲의 수호자", en:"Guardian of the Moss Forest", d:"72.7 × 90.9 cm (30F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/golden-tree-mirror-lake.jpg", kr:"거울 호수의 금나무", en:"Golden Tree by the Mirror Lake", d:"72.7 × 90.9 cm (30F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/encounter-red-forest.jpg", kr:"붉은 숲의 조우", en:"Encounter in the Red Forest", d:"72.7 × 60.6 cm (20F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/us-green-forest.jpg", kr:"초록숲의 우리들", en:"Us in the Green Forest", d:"65.1 × 53.0 cm (15F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/still-gaze.jpg", kr:"응시", en:"Still Gaze", d:"65.1 × 53.0 cm (15F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/golden-tree-moonlit-desert.jpg", kr:"달빛 사막의 금나무", en:"Golden Tree of the Moonlit Desert", d:"72.7 × 60.6 cm (20F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/mellow-oasis.jpg", kr:"나른한 오아시스", en:"Mellow Oasis", d:"72.7 × 60.6 cm (20F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/end-of-the-desert.jpg", kr:"사막의 끝", en:"The End of the Desert", d:"72.7 × 60.6 cm (20F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/mysterious-desert.jpg", kr:"신비의 사막", en:"Mysterious Desert", d:"53.0 × 45.5 cm (10F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/autumn-leaves.jpg", kr:"가을 단풍", en:"Autumn Leaves", d:"91.0 × 91.0 cm (50S) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/my-place.jpg", kr:"나의 자리", en:"My Place", d:"53.0 × 45.5 cm (10F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/toward-the-moonlight.jpg", kr:"달빛을 향해", en:"Toward the Moonlight", d:"116.8 × 91.0 cm (50F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/silent-flight.jpg", kr:"고요한 비상", en:"Silent Flight", d:"116.8 × 91.0 cm (50F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/golden-tree-moonlight.jpg", kr:"달밤의 금나무", en:"Golden Tree in the Moonlight", d:"72.7 × 90.9 cm (30F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/following-the-moonlight.jpg", kr:"달빛을 따라", en:"Following the Moonlight", d:"53.0 × 53.0 cm (15S) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/stargazing.jpg", kr:"별구경", en:"Stargazing", d:"53.0 × 45.5 cm (10F) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/spring-rain.jpg", kr:"봄비", en:"Spring Rain", d:"31.8 × 31.8 cm (6S) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/lovers.jpg", kr:"연인", en:"Lovers", d:"31.8 × 31.8 cm (6S) · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/milky-way-night.jpg", kr:"은하수 빛나는 밤", en:"Milky Way Night", d:"45.5 × 37.9 cm · Oil on canvas · 2026", type:"painting"},
+  {img:"assets/golden-tree-vessel.jpg", kr:"금나무 항아리", en:"Golden Tree Vessel", d:"20 × 20 × 26 cm · Ceramic, Gold · 2026", type:"ceramic"},
+  {img:"assets/guardian-and-traveler.jpg", kr:"수호자와 여행자", en:"Guardian and Traveler", d:"표범 16 × 22 × 27 cm, 인간 12 × 12 × 12 cm · Ceramic, Gold · 2026", type:"ceramic"},
+  {img:"assets/leopard-by-moonlight.jpg", kr:"달밤의 표범", en:"Leopard by Moonlight", d:"21.5 × 14.5 × 22.5 cm · Ceramic, Gold · 2026", type:"ceramic"},
+  {img:"assets/leopard-snowy-mountain.jpg", kr:"설산의 표범", en:"Leopard of the Snowy Mountain", d:"25.5 × 13 × 18 cm · Ceramic, Gold · 2026", type:"ceramic"},
+  {img:"assets/2025-kiss-of-the-iris-garden.jpg", kr:"아이리스 정원의 키스", en:"Kiss of the Iris Garden", d:"60.6 × 60.6 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-on-the-sunflower-hill.jpg", kr:"해바라기 언덕에서", en:"On The Sunflower Hill", d:"65.1 × 53.0 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-embrace-of-the-iris-garden.jpg", kr:"아이리스 정원의 포옹", en:"Embrace of the Iris Garden", d:"53.0 × 53.0 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-white-leopard-and-dancing-wildflowers.jpg", kr:"흰 표범과 춤추는 야생화들", en:"White Leopard and Dancing Wildflowers", d:"53.0 × 45.5 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-cats-and-rabbits-forest.jpg", kr:"고양이와 토끼들의 숲", en:"Cats and Rabbits' Forest", d:"72.7 × 72.7 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-cats-forest.jpg", kr:"고양이들의 숲", en:"Cat's Forest", d:"72.7 × 60.6 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-panther-and-butterflies-in-the-wildflower-garden.jpg", kr:"야생화 정원의 흑표범과 나비들", en:"Panther and Butterflies in the Wildflower Garden", d:"53.0 × 45.5 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-the-kiss-of-love.jpg", kr:"사랑의 키스", en:"The Kiss of Love", d:"65.1 × 53.0 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-a-moment-of-love.jpg", kr:"사랑의 순간", en:"A Moment of Love", d:"45.5 × 45.5 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-forehead-kiss.jpg", kr:"이마키스", en:"Forehead Kiss", d:"45.5 × 45.5 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-hidden-oasis.jpg", kr:"숨겨진 오아시스", en:"Hidden Oasis", d:"130.3 × 130.3 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-forest-of-seasons.jpg", kr:"계절의 숲", en:"Forest of Seasons", d:"145.5 × 97.0 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-golden-tree-of-paradise.jpg", kr:"낙원의 금빛나무", en:"Golden tree of Paradise", d:"116.8 × 91.0 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-apple-tree-of-paradise.jpg", kr:"낙원의 사과나무", en:"Apple Tree of Paradise", d:"72.7 × 90.9 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-welcome-to-paradise.jpg", kr:"어서와요 파라다이스에", en:"Welcome to Paradise", d:"72.7 × 60.6 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-flight.jpg", kr:"비행", en:"Flight", d:"60.6 × 60.6 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-autumn-oasis.jpg", kr:"가을의 오아시스", en:"Autumn Oasis", d:"72.7 × 72.7 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-pumpkin-rolling-in.jpg", kr:"호박이 넝쿨째", en:"Pumpkin Rolling In", d:"72.7 × 60.6 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-alone-yet-verdant.jpg", kr:"독야청청", en:"Alone Yet Verdant", d:"53.0 × 45.5 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-forest-of-stars-and-moon.jpg", kr:"별과 달의 숲", en:"Forest of Stars and Moon", d:"72.7 × 90.9 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-moonlit-oasis.jpg", kr:"달밤의 오아시스", en:"Moonlit Oasis", d:"72.7 × 60.6 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-a-walk-in-the-meadow.jpg", kr:"초원 산책", en:"A Walk in the Meadow", d:"31.8 × 31.8 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-panther-of-the-mirror-pond.jpg", kr:"거울 연못의 흑표범", en:"Panther of the Mirror Pond", d:"34.4 × 24.2 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-baby-leopard-and-strawberries.jpg", kr:"아기 표범과 딸기", en:"Baby Leopard & Strawberries", d:"20 × 20 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-baby-leopard-and-pumpkins.jpg", kr:"아기 표범과 호박", en:"Baby Leopard & Pumpkins", d:"20 × 20 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-mirror-pond.jpg", kr:"거울 연못", en:"Mirror Pond", d:"45.5 × 37.9 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-forest-of-silence.jpg", kr:"고요의 숲", en:"Forest of Silence", d:"45.5 × 37.9 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-gaze.jpg", kr:"응시", en:"Gaze", d:"31.8 × 31.8 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-night-of-stars-and-moon.jpg", kr:"별과 달의 밤", en:"Night of Stars and Moon", d:"31.8 × 31.8 cm · Oil on canvas · 2025", type:"painting", year:2025},
+  {img:"assets/2025-flower-play.jpg", kr:"꽃놀이", en:"Flower Play", d:"토우 8 × 10 × 11.5cm, 꽃 7.5 × 7.5 × 14cm(W×D×H) · Ceramic, Gold · 2025", type:"ceramic", year:2025},
+  {img:"assets/2025-panther-and-butterfly.jpg", kr:"흑표범과 나비", en:"Panther and Butterfly", d:"토우 7 × 15 × 13cm, 나비 2.5 × 3.5 × 2cm(W×D×H) · Ceramic, Gold · 2025", type:"ceramic", year:2025},
+  {img:"assets/2025-oasis.jpg", kr:"오아시스", en:"Oasis", d:"22 × 17 × 12 cm · Ceramic, Glass · 2025", type:"ceramic", year:2025},
+  {img:"assets/2025-guardian-of-paradise.jpg", kr:"파라다이스의 수호자", en:"Guardian of Paradise", d:"토우 19 × 10 × 10cm, 받침 17.5 × 18 × 4cm(W×D×H) · Ceramic, Gold · 2025", type:"ceramic", year:2025},
+  {img:"assets/2025-happy-afternoon.jpg", kr:"행복한 오후", en:"Happy Afternoon", d:"72.7 × 53.0 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2025-violet-blossom-hill.jpg", kr:"보랏빛 언덕", en:"Violet Blossom Hill", d:"53.0 × 45.5 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2025-im-a-butterfly.jpg", kr:"나는 나비", en:"I'm a Butterfly", d:"53.0 × 45.5 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-forever-in-the-moment-1.jpg", kr:"영원한 순간(1)", en:"Forever in the Moment (1)", d:"45.5 × 45.5 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-forever-in-the-moment-2.jpg", kr:"영원한 순간(2)", en:"Forever in the Moment (2)", d:"45.5 × 45.5 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-sunset-kiss.jpg", kr:"해질녘 키스", en:"Sunset Kiss", d:"45.5 × 45.5 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-crater-of-paradise.jpg", kr:"파라다이스의 분화구", en:"Crater of Paradise", d:"91.0 × 91.0 cm · Oil on canvas · 2024", type:"painting", year:2024, wide:true},
+  {img:"assets/2024-cloudy-waterfall.jpg", kr:"구름 폭포", en:"Cloudy Waterfall", d:"72.7 × 90.9 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-golden-desert-tree.jpg", kr:"사막의 금빛 나무", en:"Golden Desert Tree", d:"72.7 × 60.6 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-starry-night.jpg", kr:"별이 빛나는 밤", en:"Starry Night", d:"72.7 × 60.6 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-aurora-hunting.jpg", kr:"오로라헌팅", en:"Aurora Hunting", d:"45.5 × 45.5 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-the-winner-stands-alone.jpg", kr:"승자는 혼자다", en:"The Winner Stands Alone", d:"60.6 × 60.6 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-you-and-me.jpg", kr:"너와 나", en:"You & Me", d:"31.8 × 31.8 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-aurora.jpg", kr:"오로라", en:"Aurora", d:"33.4 × 24.2 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-heart-dandelion.jpg", kr:"♡", en:"♡ (Dandelion)", d:"30.0 × 30.0 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-heart-dreamcatcher.jpg", kr:"♡", en:"♡ (Dreamcatcher)", d:"30.0 × 30.0 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-heart-my-hat.jpg", kr:"♡", en:"♡ (My Hat)", d:"30.0 × 30.0 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-self-portrait-in-the-snow.jpg", kr:"눈밭의 자화상", en:"Self-Portrait in the Snow", d:"30.0 × 30.0 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2024-my-snowman.jpg", kr:"나의 눈사람", en:"My Snowman", d:"30 × 30 cm · Oil on canvas · 2024", type:"painting", year:2024},
+  {img:"assets/2023-camellia-oasis.jpg", kr:"카멜리아 오아시스", en:"Camellia Oasis", d:"130.3 × 130.3 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-secret-oasis.jpg", kr:"비밀의 오아시스", en:"Secret Oasis", d:"130.3 × 130.3 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-spring-sea-play.jpg", kr:"봄바다 유희", en:"Spring Sea Play", d:"116.8 × 91.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-journey-to-paradise-spring.jpg", kr:"파라다이스를 찾아서(봄)", en:"Journey to Paradise (Spring)", d:"72.7 × 72.7 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-blossom-play.jpg", kr:"꽃놀이", en:"Blossom Play", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-eternal-blossom.jpg", kr:"영원히 피는 꽃", en:"Eternal Blossom", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-eternal-happiness.jpg", kr:"영원한 행복", en:"Eternal Happiness", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-night-on-camellia-hill.jpg", kr:"카멜리아 언덕의 밤", en:"Night on Camellia Hill", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-you-me-tulip.jpg", kr:"너와나(튤립)", en:"You & Me (Tulip)", d:"45.5 × 37.9 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-garden-of-love-2.jpg", kr:"사랑의 정원2", en:"Garden of Love 2", d:"45.5 × 45.5 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-our-spring.jpg", kr:"우리의 봄(1)", en:"Our Spring (1)", d:"45.5 × 45.5 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-playful-animals-in-the-lemon-tree.jpg", kr:"레몬트리의 장난꾸러기들", en:"Playful Animals in the Lemon Tree", d:"72.7 × 90.9 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-tree-of-love-with-a-parrot.jpg", kr:"앵무새가 있는 사랑의 나무", en:"Tree of Love with a Parrot", d:"72.7 × 90.9 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-eternal-love.jpg", kr:"영원한 사랑", en:"Eternal Love", d:"72.7 × 72.7 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-eternal-love-2.jpg", kr:"영원한 사랑2", en:"Eternal Love 2", d:"72.7 × 72.7 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-moment-of-love.jpg", kr:"사랑의 순간", en:"Moment of Love", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-moonlit-kiss.jpg", kr:"달밤 키스", en:"Moonlit Kiss", d:"53.0 × 53.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-you-me.jpg", kr:"너와나", en:"You & Me", d:"45.5 × 37.9 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-the-traveler-of-paradise.jpg", kr:"파라다이스의 여행자", en:"The Traveler of Paradise", d:"91.0 × 91.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-afternoon-of-fortune.jpg", kr:"행운을 만난 오후", en:"Afternoon of Fortune", d:"72.7 × 72.7 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-hello-paradise.jpg", kr:"안녕 파라다이스!", en:"Hello, Paradise!", d:"72.7 × 72.7 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-journey-to-paradise-summer.jpg", kr:"파라다이스를 찾아서(여름)", en:"Journey to Paradise (Summer)", d:"72.7 × 72.7 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-into-the-fantasy.jpg", kr:"환상속으로", en:"Into the Fantasy", d:"72.7 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-toward-paradise.jpg", kr:"파라다이스를 향해", en:"Toward Paradise", d:"72.7 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-finding-oasis.jpg", kr:"오아시스를 찾아서", en:"Finding Oasis", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-beautiful-path.jpg", kr:"아름다운 길", en:"Beautiful Path", d:"53.0 × 53.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-oasis-of-the-red-land.jpg", kr:"붉은땅의 오아시스", en:"Oasis of the Red Land", d:"116.8 × 91.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-moonlight-fantasy.jpg", kr:"달밤 판타지", en:"Moonlight Fantasy", d:"72.7 × 90.9 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-moonlit-play.jpg", kr:"달밤유희", en:"Moonlit Play", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-starfall-night.jpg", kr:"별 내리는 밤", en:"Starfall Night", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-moonlit-oasis.jpg", kr:"달빛 오아시스", en:"Moonlit Oasis", d:"53.0 × 45.5 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-snowy-paradise.jpg", kr:"눈 내리는 파라다이스", en:"Snowy Paradise", d:"130.3 × 130.3 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-white-forest.jpg", kr:"하얀 숲", en:"White Forest", d:"145.5 × 97.0 cm · Oil on canvas · 2023", type:"painting", year:2023, wide:true},
+  {img:"assets/2023-the-tale-of-the-highest-place.jpg", kr:"가장 높은 곳의 이야기", en:"The Tale of the Highest Place", d:"91.0 × 91.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-the-snowy-tree-of-love.jpg", kr:"눈 내리는 사랑의 나무", en:"The Snowy Tree of Love", d:"72.7 × 90.9 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-journey-to-paradise-winter.jpg", kr:"파라다이스를 찾아서(겨울)", en:"Journey to Paradise (Winter)", d:"72.7 × 72.7 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-snowy-camellia-tree.jpg", kr:"눈 내리는 동백나무", en:"Snowy Camellia Tree", d:"72.7 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-white-victory.jpg", kr:"하얀 승리", en:"White Victory", d:"60.6 × 60.6 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-exploring-the-snowfields.jpg", kr:"설원 탐험", en:"Exploring the Snowfields", d:"53.0 × 53.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-shining-night-on-the-snowy-mountain.jpg", kr:"설산의 빛나는 밤", en:"Shining Night on the Snowy Mountain", d:"53.0 × 53.0 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-moonlit-snowfield.jpg", kr:"달빛 설원", en:"Moonlit Snowfield", d:"53.0 × 45.5 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2023-tree-of-paradise.jpg", kr:"파라다이스의 트리", en:"Tree of Paradise", d:"53.0 × 45.5 cm · Oil on canvas · 2023", type:"painting", year:2023},
+  {img:"assets/2022-our-garden.jpg", kr:"우리의 정원", en:"Our Garden", d:"72.7 × 90.9 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-the-secret-garden.jpg", kr:"비밀의 화원", en:"The Secret Garden", d:"90.9 × 65.1 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-following-the-butterfly.jpg", kr:"나비를 따라서", en:"Following the Butterfly", d:"72.7 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-afternoon-in-the-flower-field.jpg", kr:"꽃밭의 오후", en:"Afternoon in the Flower Field", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-woman-holding-a-tulip.jpg", kr:"튤립 안은 여자", en:"Woman Holding a Tulip", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-always-spring-with-you-1.jpg", kr:"함께라면 언제나 봄1", en:"Always Spring with You 1", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-always-spring-with-you-2.jpg", kr:"함께라면 언제나 봄2", en:"Always Spring with You 2", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-flowering-path.jpg", kr:"꽃 피는 길", en:"Flowering Path", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-afternoon-in-the-sunflower-field.jpg", kr:"해바라기밭의 오후", en:"Afternoon in the Sunflower Field", d:"53.0 × 53.0 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-we-in-the-flower-field.jpg", kr:"꽃밭에서 우리는", en:"We in the Flower Field", d:"53.0 × 53.0 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-grooming-time.jpg", kr:"그루밍 타임", en:"Grooming Time", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-friend-1.jpg", kr:"친구1", en:"Friend 1", d:"53.0 × 45.5 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-tree-of-love.jpg", kr:"사랑의 나무", en:"Tree of Love", d:"72.7 × 90.9 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-forehead-kiss-1.jpg", kr:"이마 키스1", en:"Forehead Kiss 1", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-forehead-kiss-2.jpg", kr:"이마 키스2", en:"Forehead Kiss 2", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-summer-paradise.jpg", kr:"써머 파라다이스", en:"Summer Paradise", d:"130.3 × 130.3 cm · Oil on canvas · 2022", type:"painting", year:2022, wide:true},
+  {img:"assets/2022-woman-eating-a-lemon.jpg", kr:"레몬 먹는 여자", en:"Woman Eating a Lemon", d:"72.7 × 90.9 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-siesta.jpg", kr:"시에스타", en:"Siesta", d:"72.7 × 90.9 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-into-the-fantasy.jpg", kr:"환상 속으로", en:"Into the Fantasy", d:"90.9 × 65.1 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-treasure-hunt-1.jpg", kr:"보물찾기1", en:"Treasure Hunt 1", d:"45.5 × 45.5 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-treasure-hunt-2.jpg", kr:"보물찾기2", en:"Treasure Hunt 2", d:"45.5 × 45.5 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-blue-flower-of-the-desert.jpg", kr:"사막의 푸른 꽃", en:"Blue Flower of the Desert", d:"53.0 × 53.0 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-moonlit-night-of-paradise-2.jpg", kr:"낙원의 달밤2", en:"Moonlit Night of Paradise 2", d:"72.7 × 90.9 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-moonlit-oasis.jpg", kr:"달빛 오아시스", en:"Moonlit Oasis", d:"72.7 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022},
+  {img:"assets/2022-night-play.jpg", kr:"밤의 유희", en:"Night Play", d:"60.6 × 60.6 cm · Oil on canvas · 2022", type:"painting", year:2022}
+];
+WORKS.forEach(function(w){ if(!w.year) w.year=2026; });
+var grid = document.getElementById("grid");
+WORKS.forEach(function(w, i){
+  var fig = document.createElement("figure");
+  fig.className = "work" + (w.wide ? " wide" : "") + (w.drop ? " drop" : "");
+  fig.dataset.type = w.type;
+  fig.dataset.year = w.year;
+  if(w.year !== 2026) fig.hidden = true;
+  fig.setAttribute("tabindex","0");
+  fig.setAttribute("role","button");
+  fig.setAttribute("aria-label", w.kr + " 크게 보기");
+  var no = ("0" + (WORKS.slice(0,i+1).filter(function(x){return x.year===w.year;}).length)).slice(-2);
+  fig.innerHTML = '<div class="ph"><img src="' + w.img + '" alt="' + w.kr + ' (' + w.en + ')" loading="lazy" /></div>' +
+    '<figcaption><span class="idx">No. ' + no + '</span>' +
+    '<span class="t">' + w.en + '<span>' + w.kr + '</span></span>' +
+    '<span class="d">' + w.d + '</span></figcaption>';
+  fig.addEventListener("click", function(){ openLb(i); });
+  fig.addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openLb(i); } });
+  grid.appendChild(fig);
+});
+var curYear = "2026", curType = "all";
+function applyFilter(){
+  var n = 0;
+  document.querySelectorAll(".work").forEach(function(el){
+    var show = el.dataset.year === curYear && (curType === "all" || el.dataset.type === curType);
+    el.hidden = !show; if(show) n++;
+  });
+  document.getElementById("works-count").textContent = curYear + " · " + n + " works";
+}
+document.querySelectorAll("[data-year]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll("[data-year]").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true"); curYear = btn.dataset.year; applyFilter();
+  });
+});
+document.querySelectorAll("[data-filter]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll("[data-filter]").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true"); curType = btn.dataset.filter; applyFilter();
+  });
+});
+var langBtns = document.querySelectorAll(".lang button");
+langBtns.forEach(function(btn){
+  btn.addEventListener("click", function(){
+    langBtns.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    document.getElementById("note-kr").hidden = btn.dataset.lang !== "kr";
+    document.getElementById("note-en").hidden = btn.dataset.lang !== "en";
+  });
+});
+var lb = document.getElementById("lb"), cur = 0;
+function showLb(){
+  var w = WORKS[cur];
+  var img = document.getElementById("lb-img");
+  img.src = w.img; img.alt = w.kr + " (" + w.en + ")";
+  document.getElementById("lb-title").innerHTML = w.en + "<span>" + w.kr + "</span>";
+  document.getElementById("lb-detail").textContent = w.d;
+  document.getElementById("lb-count").textContent = (cur + 1) + " / " + WORKS.length;
+}
+function openLb(i){ cur = i; showLb(); if(!lb.open) lb.showModal(); }
+function step(n){ cur = (cur + n + WORKS.length) % WORKS.length; showLb(); }
+document.querySelectorAll("[data-open]").forEach(function(el){
+  var i = parseInt(el.dataset.open, 10);
+  el.addEventListener("click", function(){ openLb(i); });
+  el.addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openLb(i); } });
+});
+document.getElementById("lb-prev").addEventListener("click", function(){ step(-1); });
+document.getElementById("lb-next").addEventListener("click", function(){ step(1); });
+document.getElementById("lb-close").addEventListener("click", function(){ lb.close(); });
+lb.addEventListener("click", function(e){ if(e.target === lb) lb.close(); });
+var gate = document.getElementById("gate");
+requestAnimationFrame(function(){ gate.classList.add("ready"); });
+
+/* BGM: "Peaceful Piano with Gentle Wind & Forest Ambience"
+   by MeditativeTiger (Pixabay Content License), trimmed/faded.
+   Browsers usually block sound autoplay, so try on load and
+   start for certain on the ENTER tap. Kept quiet on purpose. */
+var bgm = document.getElementById("bgm");
+var bgmToggle = document.getElementById("bgm-toggle");
+var bgmLabel = document.getElementById("bgm-label");
+var BGM_VOLUME = 0.18;
+var bgmOn = true;
+var bgmFade = null;
+bgm.volume = 0;
+function fadeBgm(to, ms, done){
+  if(bgmFade) cancelAnimationFrame(bgmFade);
+  var from = bgm.volume, start = null;
+  function step(ts){
+    if(!start) start = ts;
+    var t = Math.min((ts - start) / ms, 1);
+    bgm.volume = from + (to - from) * t;
+    if(t < 1){ bgmFade = requestAnimationFrame(step); }
+    else { bgmFade = null; if(done) done(); }
+  }
+  bgmFade = requestAnimationFrame(step);
+}
+function syncBgmToggle(){
+  bgmToggle.setAttribute("aria-pressed", bgmOn ? "true" : "false");
+  bgmToggle.setAttribute("aria-label", bgmOn ? "배경음 끄기" : "배경음 켜기");
+  bgmLabel.textContent = bgmOn ? "Sound On" : "Sound Off";
+}
+function startBgm(){
+  if(!bgmOn) return;
+  var p = bgm.play();
+  if(p && p.then){
+    p.then(function(){ fadeBgm(BGM_VOLUME, 2400); }).catch(function(){ /* blocked until ENTER */ });
+  } else {
+    fadeBgm(BGM_VOLUME, 2400);
+  }
+}
+startBgm();
+bgmToggle.addEventListener("click", function(){
+  bgmOn = !bgmOn;
+  syncBgmToggle();
+  if(bgmOn){
+    startBgm();
+  } else {
+    fadeBgm(0, 600, function(){ bgm.pause(); });
+  }
+});
+
+function enterGate(){
+  if(!gate || gate.classList.contains("gone")) return;
+  startBgm();
+  bgmToggle.hidden = false;
+  requestAnimationFrame(function(){ bgmToggle.classList.add("show"); });
+  gate.classList.add("gone");
+  document.body.classList.remove("gated");
+  setTimeout(function(){ gate.remove(); }, 1000);
+}
+document.getElementById("gate-enter").addEventListener("click", enterGate);
+gate.addEventListener("click", function(e){ if(e.target === gate || e.target.classList.contains("gate-shade") || e.target.classList.contains("gate-img")) enterGate(); });
+document.addEventListener("keydown", function(e){
+  if(gate && !gate.classList.contains("gone") && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); enterGate(); return; }
+  if(!lb.open) return;
+  if(e.key === "ArrowLeft") step(-1);
+  if(e.key === "ArrowRight") step(1);
+});
+document.querySelectorAll(".video-wrap").forEach(function(wrap){
+  var video = wrap.querySelector("video");
+  var btn = wrap.querySelector(".play-btn");
+  var tag = btn.querySelector(".ext-tag");
+  var tagHtml = tag ? tag.innerHTML : "";
+  var src = video.getAttribute("src");
+  var blobUrl = null, fetching = null;
+  /* Phone webviews often cannot stream the mp4 file directly (no range
+     requests), so the tap appears to do nothing. Fetch the whole file
+     ahead of time and play it from memory instead. */
+  function fetchVideo(){
+    if(blobUrl) return Promise.resolve(blobUrl);
+    if(!fetching){
+      fetching = fetch(src).then(function(r){
+        if(!r.ok) throw new Error(r.status);
+        return r.blob();
+      }).then(function(b){
+        blobUrl = URL.createObjectURL(b);
+        return blobUrl;
+      }).catch(function(){ fetching = null; return null; });
+    }
+    return fetching;
+  }
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      if(entries.some(function(e){ return e.isIntersecting; })){ fetchVideo(); io.disconnect(); }
+    }, { rootMargin: "800px" });
+    io.observe(wrap);
+  }
+  function reset(label){
+    wrap.classList.remove("loading", "playing");
+    if(tag) tag.innerHTML = label || tagHtml;
+  }
+  video.addEventListener("playing", function(){
+    wrap.classList.remove("loading");
+    wrap.classList.add("playing");
+    video.controls = true;
+  });
+  video.addEventListener("ended", function(){ reset(); video.controls = true; });
+  btn.addEventListener("click", function(){
+    document.querySelectorAll(".video-wrap video").forEach(function(other){
+      if(other !== video && !other.paused) other.pause();
+    });
+    wrap.classList.add("loading");
+    if(tag) tag.textContent = "Loading";
+    video.controls = true;
+    fetchVideo().then(function(url){
+      if(url && video.src !== url) video.src = url;
+      var p = video.play();
+      if(p && p.catch) p.catch(function(){
+        /* Autoplay refused after the wait: leave the native controls
+           showing so a tap on them starts it. */
+        wrap.classList.remove("loading");
+        wrap.classList.add("playing");
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>

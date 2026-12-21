@@ -327,10 +327,10 @@
   .mailing{margin-top:52px;padding-top:34px;border-top:1px solid var(--dark-line);scroll-margin-top:56px}
   .mailing .kicker{margin:0 0 10px;font-family:"Archivo",sans-serif;font-size:11px;font-weight:700;
     letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-  .mailing h3{margin:0;font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;
-    font-size:clamp(22px,3.2vw,32px);line-height:1.1;letter-spacing:-.005em;color:var(--dark-ink)}
-  .mailing h3 span{display:inline-block;font-family:"Pretendard Variable",sans-serif;font-weight:600;
-    font-size:.52em;letter-spacing:.04em;text-transform:none;color:var(--dark-muted);margin-left:.5em;vertical-align:middle}
+  .mailing h3{margin:0;font-family:"Archivo",sans-serif;font-weight:500;text-transform:none;
+    font-size:clamp(19px,2.2vw,24px);line-height:1.25;letter-spacing:-.01em;color:var(--dark-ink)}
+  .mailing h3 span{display:inline-block;font-family:"Pretendard Variable",sans-serif;font-weight:500;
+    font-size:.65em;letter-spacing:.03em;text-transform:none;color:var(--dark-muted);margin-left:.55em;vertical-align:baseline}
   .mailing .desc{margin:12px 0 0;color:var(--dark-muted);font-size:14.5px;line-height:1.7;max-width:64ch}
   .mail-form{display:grid;gap:14px 16px;margin-top:24px;max-width:840px}
   @media(min-width:860px){.mail-form{grid-template-columns:1fr 1.3fr auto;align-items:end}}
@@ -534,7 +534,7 @@
       </div>
     </div>
     <div class="grid" id="grid"></div>
-    <p class="works-mailing"><a class="sec-jump" href="#mailing">Exhibition &amp; New Works · 전시·신작 안내 <span aria-hidden="true">↓</span></a></p>
+    <p class="works-mailing"><a class="sec-jump" href="#mailing">Exhibition Updates · 전시 소식 <span aria-hidden="true">↓</span></a></p>
   </section>
   <section class="exhibit" id="exhibition">
     <div class="wrap">
@@ -958,8 +958,8 @@
       </figure>
       <section class="mailing" id="mailing" aria-labelledby="mailing-title">
         <p class="kicker">Mailing List</p>
-        <h3 id="mailing-title">Exhibition &amp; New Works <span>· 전시·신작 안내</span></h3>
-        <p class="desc">새로운 전시와 신작 소식을 메일로 보내드립니다. Receive updates on upcoming exhibitions and new works.</p>
+        <h3 id="mailing-title">Exhibition Updates <span>· 전시 소식</span></h3>
+        <p class="desc">전시 개최 소식과 전시 출품작 안내를 보내드립니다. Receive exhibition announcements and viewing lists.</p>
         <form class="mail-form" id="mailing-form" action="https://docs.google.com/forms/d/e/1FAIpQLScXSoO7wmLdhupIyt3YubKnoukOD79xVz9N4u3It8PhUjkj7Q/formResponse" method="POST" target="mailing-frame">
           <label class="mail-field" for="mail-name">
             <span>Name · 성함 <em>선택</em></span>

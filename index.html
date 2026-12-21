@@ -1289,6 +1289,16 @@ function enterGate(){
   document.body.classList.remove("gated");
   setTimeout(function(){ gate.remove(); }, 1000);
 }
+if(window.location.hash === "#mailing"){
+  document.body.classList.remove("gated");
+  if(gate) gate.remove();
+  bgmToggle.hidden = false;
+  requestAnimationFrame(function(){ bgmToggle.classList.add("show"); });
+  requestAnimationFrame(function(){
+    var m = document.getElementById("mailing");
+    if(m) m.scrollIntoView({ behavior: "auto", block: "start" });
+  });
+}
 document.getElementById("gate-enter").addEventListener("click", enterGate);
 gate.addEventListener("click", function(e){ if(e.target === gate || e.target.classList.contains("gate-shade") || e.target.classList.contains("gate-img")) enterGate(); });
 document.addEventListener("keydown", function(e){

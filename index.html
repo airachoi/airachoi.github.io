@@ -320,6 +320,44 @@
     font-size:13px;color:var(--gold);transition:background .25s,color .25s,border-color .25s}
   .contact a:hover .ext{background:var(--gold);border-color:var(--gold);color:#14100a}
   .legal{margin-top:52px;color:#6f7771;font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  /* Exhibition & New Works — mailing list */
+  .works-mailing{margin:56px 0 0;padding-top:16px;border-top:1px solid var(--line);text-align:right}
+  .works-mailing .sec-jump{white-space:normal}
+  @media(max-width:680px){.works-mailing{text-align:left}}
+  .mailing{margin-top:52px;padding-top:34px;border-top:1px solid var(--dark-line);scroll-margin-top:56px}
+  .mailing .kicker{margin:0 0 10px;font-family:"Archivo",sans-serif;font-size:11px;font-weight:700;
+    letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .mailing h3{margin:0;font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;
+    font-size:clamp(22px,3.2vw,32px);line-height:1.1;letter-spacing:-.005em;color:var(--dark-ink)}
+  .mailing h3 span{display:inline-block;font-family:"Pretendard Variable",sans-serif;font-weight:600;
+    font-size:.52em;letter-spacing:.04em;text-transform:none;color:var(--dark-muted);margin-left:.5em;vertical-align:middle}
+  .mailing .desc{margin:12px 0 0;color:var(--dark-muted);font-size:14.5px;line-height:1.7;max-width:64ch}
+  .mail-form{display:grid;gap:14px 16px;margin-top:24px;max-width:840px}
+  @media(min-width:860px){.mail-form{grid-template-columns:1fr 1.3fr auto;align-items:end}}
+  .mail-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+  .mail-field > span{font-family:"Archivo",sans-serif;font-size:11px;font-weight:700;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--dark-muted)}
+  .mail-field em{font-style:normal;font-family:"Pretendard Variable",sans-serif;font-weight:500;
+    letter-spacing:.02em;text-transform:none;color:#6f7771;margin-left:6px}
+  .mail-field input{width:100%;height:48px;padding:0 14px;color:var(--dark-ink);background:rgba(242,242,239,.03);
+    border:1px solid var(--dark-line);border-radius:0;font:inherit;font-size:15px;min-height:44px}
+  .mail-field input::placeholder{color:#6f7771}
+  .mail-field input:hover{border-color:#3a443e}
+  .mail-field input:focus{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold)}
+  .mail-field input:-webkit-autofill{-webkit-text-fill-color:var(--dark-ink);-webkit-box-shadow:0 0 0 1000px #121815 inset}
+  .mail-form button{height:48px;min-height:48px;padding:0 28px;border:1px solid var(--gold);border-radius:999px;
+    color:var(--gold);background:transparent;font-family:"Archivo",sans-serif;font-size:12px;font-weight:700;
+    letter-spacing:.18em;text-transform:uppercase;transition:background .25s,color .25s,border-color .25s;white-space:nowrap}
+  .mail-form button:hover,.mail-form button:focus-visible{background:var(--gold);color:#14100a}
+  .mail-form button:disabled{opacity:.6;cursor:default}
+  @media(max-width:859px){.mail-form{max-width:520px}}
+  .mail-done{margin:24px 0 0;padding:18px 20px;border:1px solid var(--dark-line);background:rgba(211,169,78,.07);
+    color:var(--dark-ink);font-size:15px;line-height:1.7;max-width:840px;scroll-margin-top:80px}
+  .mail-done:focus{outline:none}
+  .mail-done b{display:block;font-family:"Archivo",sans-serif;font-size:11px;font-weight:700;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+  .mail-err{margin:12px 0 0;color:#e2a08f;font-size:13.5px}
+  .mail-frame{position:absolute;width:0;height:0;border:0;visibility:hidden;pointer-events:none}
   dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1020px);width:100%}
   dialog::backdrop{background:rgba(242,240,235,.97)}
   .lb{background:#fdfcf9;color:#101112;padding:18px;border:1px solid #e8e4db;
@@ -496,6 +534,7 @@
       </div>
     </div>
     <div class="grid" id="grid"></div>
+    <p class="works-mailing"><a class="sec-jump" href="#mailing">Exhibition &amp; New Works · 전시·신작 안내 <span aria-hidden="true">↓</span></a></p>
   </section>
   <section class="exhibit" id="exhibition">
     <div class="wrap">
@@ -917,6 +956,25 @@
         <img src="assets/artist-gallerywe-profile.jpg" alt="갤러리위 전시장에서 플라밍고와 표범이 그려진 작품 옆에 선 아이라최 작가" loading="lazy" />
         <figcaption>갤러리위 《낙원의 안쪽》 · 2026</figcaption>
       </figure>
+      <section class="mailing" id="mailing" aria-labelledby="mailing-title">
+        <p class="kicker">Mailing List</p>
+        <h3 id="mailing-title">Exhibition &amp; New Works <span>· 전시·신작 안내</span></h3>
+        <p class="desc">새로운 전시와 신작 소식을 메일로 보내드립니다. Receive updates on upcoming exhibitions and new works.</p>
+        <form class="mail-form" id="mailing-form" action="https://docs.google.com/forms/d/e/1FAIpQLScXSoO7wmLdhupIyt3YubKnoukOD79xVz9N4u3It8PhUjkj7Q/formResponse" method="POST" target="mailing-frame">
+          <label class="mail-field" for="mail-name">
+            <span>Name · 성함 <em>선택</em></span>
+            <input type="text" id="mail-name" name="entry.1217318027" autocomplete="name" />
+          </label>
+          <label class="mail-field" for="mail-email">
+            <span>Email · 이메일 <em>필수</em></span>
+            <input type="email" id="mail-email" name="entry.1926245895" autocomplete="email" inputmode="email" placeholder="name@example.com" required />
+          </label>
+          <button type="submit" id="mailing-submit">신청하기 · Join</button>
+        </form>
+        <p class="mail-err" id="mailing-error" role="alert" hidden></p>
+        <p class="mail-done" id="mailing-done" role="status" aria-live="polite" tabindex="-1" hidden><b>Subscribed · 신청 완료</b>등록되었습니다. 새로운 전시와 신작 소식으로 찾아뵙겠습니다. / Thank you for subscribing.</p>
+        <iframe class="mail-frame" id="mailing-frame" name="mailing-frame" title="Exhibition &amp; New Works mailing form response" aria-hidden="true" tabindex="-1"></iframe>
+      </section>
       <div class="contact">
         <a href="https://www.saatchiart.com/airachoi" rel="noopener"><span>Saatchi Art</span><span class="addr">saatchiart.com/airachoi<span class="ext" aria-hidden="true">↗</span></span></a>
         <a href="https://www.instagram.com/aira_choi" rel="noopener"><span>Instagram</span><span class="addr">@aira_choi<span class="ext" aria-hidden="true">↗</span></span></a>
@@ -1297,6 +1355,59 @@ document.querySelectorAll(".video-wrap").forEach(function(wrap){
     });
   });
 });
+
+/* Mailing list: post to the Google Form through a hidden iframe, so the visitor
+   stays on airachoi.com and sees the confirmation in place. */
+(function(){
+  var mailForm = document.getElementById("mailing-form");
+  var mailDone = document.getElementById("mailing-done");
+  var mailFrame = document.getElementById("mailing-frame");
+  var mailBtn = document.getElementById("mailing-submit");
+  var mailErr = document.getElementById("mailing-error");
+  if(!mailForm || !mailFrame || !mailDone) return;
+  var mailBusy = false, mailTimer = null;
+  function mailReset(){
+    mailBusy = false;
+    if(mailTimer){ clearTimeout(mailTimer); mailTimer = null; }
+    mailBtn.disabled = false;
+    mailBtn.textContent = "신청하기 · Join";
+  }
+  mailForm.addEventListener("submit", function(e){
+    var email = document.getElementById("mail-email");
+    if(!email.value.trim() || !email.checkValidity()){
+      e.preventDefault();
+      if(mailErr){ mailErr.textContent = "이메일 주소를 확인해 주세요. Please enter a valid email address."; mailErr.hidden = false; }
+      email.focus();
+      return;
+    }
+    if(mailErr) mailErr.hidden = true;
+    mailBusy = true;
+    mailBtn.disabled = true;
+    mailBtn.textContent = "신청 중… · Sending";
+    mailTimer = setTimeout(function(){
+      mailReset();
+      if(mailErr){ mailErr.textContent = "전송에 시간이 걸리고 있습니다. 잠시 후 다시 시도해 주세요. / The request timed out — please try again."; mailErr.hidden = false; }
+    }, 20000);
+  });
+  mailFrame.addEventListener("load", function(){
+    if(!mailBusy) return;
+    mailReset();
+    mailForm.hidden = true;
+    if(mailErr) mailErr.hidden = true;
+    mailDone.hidden = false;
+    mailDone.focus({preventScroll:true});
+  });
+  document.querySelectorAll('a[href="#mailing"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var target = document.getElementById("mailing");
+      if(!target) return;
+      e.preventDefault();
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "start"});
+      if(history.replaceState) history.replaceState(null, "", "#mailing");
+    });
+  });
+})();
 </script>
 </body>
 </html>
